@@ -1,10 +1,10 @@
 {
-  "generated": "2026-12-02T06:36:54+00:00",
+  "generated": "2026-12-03T06:38:51+00:00",
   "window_days": 3,
   "counts": {
-    "stocks": 16,
-    "crypto": 9,
-    "gold": 5
+    "stocks": 15,
+    "crypto": 8,
+    "gold": 7
   },
   "sources": [
     {
@@ -29,7 +29,7 @@
       "name": "CNBC Earnings",
       "category": "stocks",
       "status": "ok",
-      "items": 1
+      "items": 5
     },
     {
       "name": "CoinDesk",
@@ -58,244 +58,244 @@
   ],
   "items": [
     {
+      "title": "Small Caps Snapshot: St George Mining, Harmoney, AuMEGA Metals and Dalaroo Metals",
+      "link": "https://finance.yahoo.com/video/small-caps-snapshot-st-george-061515082.html?.tsrc=rss",
+      "source": "Yahoo Gold Futures",
+      "category": "gold",
+      "published": "2026-12-03T06:15:15+00:00",
+      "summary": "St George Mining, Harmoney, AuMEGA Metals and Dalaroo Metals feature in Proactive's Thursday small cap news roundup, covering rare earths processing, Australian lending growth, gold exploration and drilling developments. St George Mining (ASX:SGQ) reported that carbothermic bench"
+    },
+    {
       "title": "Here\u2019s what happened in crypto today",
       "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "Cointelegraph",
       "category": "crypto",
-      "published": "2026-12-02T06:00:00+00:00",
+      "published": "2026-12-03T06:00:00+00:00",
       "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation."
     },
     {
-      "title": "MLB begins player lockout after failing to reach new labor deal",
-      "link": "https://www.cnbc.com/2026/12/02/mlb-agreement-players-lockout.html",
+      "title": "U.S. lawmakers set to vote on shutting Chinese automakers out of American market",
+      "link": "https://www.cnbc.com/2026/12/03/china-automakers-byd-car-ban-congress-.html",
       "source": "CNBC Top News",
       "category": "stocks",
-      "published": "2026-12-02T05:34:20+00:00",
-      "summary": "Major League Baseball began a lockout of its players from 12:01 a.m. ET Wednesday after failing to reach a new labor deal with the MLBPA."
+      "published": "2026-12-03T05:47:02+00:00",
+      "summary": "The bill, if enacted, would bar Chinese automakers from entering the world's second-largest auto market, as tensions with Beijing rise."
     },
     {
-      "title": "Hedge funds have dumped their bitcoin shorts and its not necessarily bullish",
-      "link": "https://www.coindesk.com/markets/2026/12/02/hedge-funds-have-dumped-their-bitcoin-shorts-and-its-not-necessarily-bullish",
-      "source": "CoinDesk",
-      "category": "crypto",
-      "published": "2026-12-02T05:16:57+00:00",
-      "summary": "The drop in CME futures shorts looks bullish, but it mostly reflects the unwinding of a popular arbitrage trade that is also draining bitcoin ETFs."
-    },
-    {
-      "title": "New York judge bars Kalshi from offering sports contracts to under-21s",
-      "link": "https://cointelegraph.com/news/new-york-judge-bars-kalshi-from-offering-sports-contracts-to-under-21s?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "title": "Ex-White House crypto adviser leaves door open to partial CLARITY revival",
+      "link": "https://cointelegraph.com/news/ex-white-house-crypto-adviser-leaves-door-open-to-partial-clarity-revival?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "Cointelegraph",
       "category": "crypto",
-      "published": "2026-12-02T04:57:34+00:00",
-      "summary": "The temporary order applies only to future trades by users in New York, and comes a month before the court is set to hear arguments Jan. 8 on whether to impose broader restrictions."
+      "published": "2026-12-03T05:46:06+00:00",
+      "summary": "Patrick Witt, who helped negotiate the CLARITY Act, said chances of shipping parts of the stalled crypto bill are \u201cless likely than not\u201d but not zero."
     },
     {
-      "title": "Bitcoin whipsaws around $60,000 as Nvidia scrutiny stalls the AI rebound",
-      "link": "https://www.coindesk.com/markets/2026/12/02/bitcoin-whipsaws-around-usd60-000-as-nvidia-scrutiny-stalls-the-ai-rebound",
+      "title": "Bitcoin falls under $57,000 on renewed 50bps Fed hike talk, Trump Media loan fallout",
+      "link": "https://www.coindesk.com/markets/2026/12/03/bitcoin-falls-under-usd58-000-as-50-basis-point-fed-hike-talk-resurfaces",
       "source": "CoinDesk",
       "category": "crypto",
-      "published": "2026-12-02T04:49:30+00:00",
-      "summary": "Bitcoin swung between $59,500 and $61,400 as Asian stocks reversed early gains, and one analyst said November's ETF outflows show institutional demand has dried up."
+      "published": "2026-12-03T05:45:09+00:00",
+      "summary": "Markets are once again assigning a small possibility that the Fed could hike rates by 50 basis points this month. Trump Media's loan fiasco is further souring sentiment."
     },
     {
-      "title": "Ripple and XRP Ledger validators pause lending launch after last-minute checks",
-      "link": "https://www.coindesk.com/tech/2026/12/02/ripple-and-xrp-ledger-validators-pause-lending-launch-after-last-minute-checks",
+      "title": "Iran threatens to retaliate regionwide if its energy sites are hit",
+      "link": "https://www.cnbc.com/2026/12/03/iran-war-trump-hormuz-oil-.html",
+      "source": "CNBC Top News",
+      "category": "stocks",
+      "published": "2026-12-03T05:43:28+00:00",
+      "summary": "Iran threatened to destroy energy infrastructure across the Middle East if Tehran's own facilities were targeted, as clashes in the region escalated."
+    },
+    {
+      "title": "Trump Media gave its bitcoin lender the right to sell coins backing a $200 million loan",
+      "link": "https://www.coindesk.com/markets/2026/12/03/trump-media-gave-its-bitcoin-lender-the-right-to-sell-coins-backing-a-usd200-million-loan",
       "source": "CoinDesk",
       "category": "crypto",
-      "published": "2026-12-02T04:39:13+00:00",
-      "summary": "The planned December launch is on hold after mathematical checks identified issues requiring fixes and independent verification. No funds were affected, and validators can restart the approval process once the work is complete."
+      "published": "2026-12-03T05:14:43+00:00",
+      "summary": "Blockchain.com can sell or lend the coins without asking Trump Media, which would have an unsecured claim for their return if the lender failed."
     },
     {
-      "title": "3 Australian Undervalued Stocks To Watch In December 2026",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/3-australian-undervalued-stocks-watch-042756169.html?.tsrc=rss",
-      "source": "Yahoo Gold Futures",
-      "category": "gold",
-      "published": "2026-12-02T04:27:56+00:00",
-      "summary": "Warren Buffett\u2019s recent warning that markets look more like a casino has many Australian investors rethinking what they own. When speculation dominates headlines, quietly cash generative businesses trading below estimated fair value can be easy to overlook. That gap between cash "
-    },
-    {
-      "title": "Warren Buffett bet on Japan when few others would. It became a $20 billion triumph",
-      "link": "https://www.cnbc.com/2026/12/02/warren-buffett-berkshire-japan-trading-houses-.html",
-      "source": "CNBC Top News",
-      "category": "stocks",
-      "published": "2026-12-02T04:21:06+00:00",
-      "summary": "Berkshire has accumulated paper gains of nearly 130%, excluding dividends, from its investments in five Japanese trading houses."
-    },
-    {
-      "title": "Senate banking chair \u2018prepared to compel\u2019 Lutnick to testify on Nvidia after he backs out",
-      "link": "https://www.cnbc.com/2026/12/01/lutnick-senate-testimony-nvidia-huang.html",
-      "source": "CNBC Top News",
-      "category": "stocks",
-      "published": "2026-12-02T04:20:11+00:00",
-      "summary": "Lutnick has come under scrutiny over his handling of Nvidia, which is embroiled in controversy over CEO Jensen Huang's relations with a Megaspeed executive."
-    },
-    {
-      "title": "Nvidia\u2019s Jensen Huang says he didn\u2019t believe Alice Huang was a Chinese spy",
-      "link": "https://www.cnbc.com/2026/12/01/nvidia-jensen-huang-congress-china-testimony.html",
-      "source": "CNBC Top News",
-      "category": "stocks",
-      "published": "2026-12-02T04:12:42+00:00",
-      "summary": "Huang's opening statement came before his closed-door testimony before the heads of the House Foreign Affairs and China Select Committees."
-    },
-    {
-      "title": "Nvidia CEO Jensen Huang had \u2018willful blindness\u2019 on chips and national security, Mast says",
-      "link": "https://www.cnbc.com/2026/12/01/jensen-huang-had-willful-blindness-on-chips-and-national-security-gop-rep-says-after-nvidia-ceo-testimony.html",
-      "source": "CNBC Top News",
-      "category": "stocks",
-      "published": "2026-12-02T03:32:08+00:00",
-      "summary": "\"We need to know if Nvidia broke export control laws ... and if the administration turned a blind eye,\" said Rep. Ro Khanna after Huang's testimony."
-    },
-    {
-      "title": "Gold extends losses as strong U.S. jobs data bolsters Fed rate-hike expectations",
-      "link": "https://finance.yahoo.com/markets/commodities/articles/gold-extends-losses-strong-u-032045550.html?.tsrc=rss",
-      "source": "Yahoo Gold Futures",
-      "category": "gold",
-      "published": "2026-12-02T03:20:45+00:00",
-      "summary": "At 21:46 ET (02:16 GMT), spot gold fell 0.6% to $3,583.60 an ounce, while U.S. gold futures declined 0.5% to $3,608.20. Spot silver dropped 1.2% to $42.6595 an ounce, while platinum slipped 0.7% to $1,304.11. Spot palladium lost 1.1% to $892.50, while palladium futures fell 1.1% "
-    },
-    {
-      "title": "My husband covers his dad\u2019s housing costs while his sister lives there rent-free. Can we evict her when their father dies?",
-      "link": "https://www.marketwatch.com/story/my-husband-60-maintains-his-dads-house-his-sister-lives-there-for-free-can-we-evict-her-when-their-father-dies-e8c33053?mod=mw_rss_topstories",
+      "title": "Should I move up my wedding just to get on my fianc\u00e9\u2019s health insurance, or will that make it less special?",
+      "link": "https://www.marketwatch.com/story/should-i-move-up-my-wedding-just-to-get-on-my-fiances-health-insurance-or-will-that-make-it-less-special-84b7412d?mod=mw_rss_topstories",
       "source": "MarketWatch",
       "category": "stocks",
-      "published": "2026-12-02T03:15:00+00:00",
-      "summary": "\u201cHis sister, 50, still lives at home and has never paid for rent, utilities or groceries.\u201d"
+      "published": "2026-12-03T05:01:00+00:00",
+      "summary": "We were planning to get married next fall, but I just got laid off and lost my health coverage. What are my options?"
     },
     {
-      "title": "Amazon enters open-weight AI race with first frontier model, Ergo",
-      "link": "https://cointelegraph.com/news/amazon-enters-open-weight-ai-race-with-first-frontier-model-ergo?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "category": "crypto",
-      "published": "2026-12-02T01:42:59+00:00",
-      "summary": "Amazon is entering an open-weight AI market that is being muscled in by Chinese players such as DeepSeek, Moonshot and Alibaba."
-    },
-    {
-      "title": "Warren Buffett, the billionaire sage of investing, dies at age 96",
-      "link": "https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html",
-      "source": "CNBC Top News",
-      "category": "stocks",
-      "published": "2026-12-02T01:10:27+00:00",
-      "summary": "An affable tycoon and philanthropist, Warren Buffett became one of the world's richest and most respected investors."
-    },
-    {
-      "title": "Warren Buffett, the world\u2019s best-known investor and former chairman of Berkshire Hathaway, dies at 96",
-      "link": "https://www.marketwatch.com/story/warren-buffett-the-worlds-best-known-investor-and-former-chairman-of-berkshire-hathaway-dies-at-96-85fa29c9?mod=mw_rss_topstories",
+      "title": "Thanks to Warren Buffett, I found three \u2018magic beans\u2019 for my financial independence",
+      "link": "https://www.marketwatch.com/story/i-found-three-magic-beans-to-grow-my-finances-warren-buffett-would-approve-1b53e22f?mod=mw_rss_topstories",
       "source": "MarketWatch",
       "category": "stocks",
-      "published": "2026-12-02T01:07:00+00:00",
-      "summary": "Known as the \u201cOracle of Omaha\u201d for his closely followed pronouncements on markets and investing as well as his folksy demeanor and practical lifestyle tips, Buffett is seen as perhaps the most successful investor of the past six decades or more."
+      "published": "2026-12-03T04:36:00+00:00",
+      "summary": "The Oracle of Omaha famously liked fast food, but he took a slow approach to finance."
     },
     {
-      "title": "Corporate insiders are buying the dip again \u2014 and that\u2019s a good sign for the stock market",
-      "link": "https://www.marketwatch.com/story/corporate-insiders-are-buying-the-dip-again-and-thats-a-good-sign-for-the-stock-market-84557ecf?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "category": "stocks",
-      "published": "2026-12-02T01:00:00+00:00",
-      "summary": "Executives bought stocks in their own companies in November at the highest rate in three years"
-    },
-    {
-      "title": "My wealthy brother and I split a $6,000 bill 50/50 for our parents\u2019 Christmas flights and hotel. Is that fair?",
-      "link": "https://www.marketwatch.com/story/my-wealthy-brother-and-i-split-a-6-000-bill-to-host-our-parents-for-christmas-50-50-is-that-fair-6064feca?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "category": "stocks",
-      "published": "2026-12-02T00:30:00+00:00",
-      "summary": "\u201cMy costs last year came to $3,000, and they went straight onto my credit card.\u201d"
-    },
-    {
-      "title": "Treasury yields and oil prices are surging: Why this time it could actually signal good news for the economy",
-      "link": "https://www.marketwatch.com/story/treasury-yields-and-oil-prices-are-surging-why-this-time-it-could-actually-signal-good-news-for-the-economy-e1fbd1fc?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "category": "stocks",
-      "published": "2026-12-02T00:30:00+00:00",
-      "summary": "Oil and Treasury yields are rising together again. That could be good news for the economy."
-    },
-    {
-      "title": "I used air miles to purchase flights for my partner and me. He insists that\u2019s free money. Who\u2019s right?",
-      "link": "https://www.marketwatch.com/story/i-used-air-miles-to-purchase-flights-for-my-partner-and-me-he-insists-thats-free-money-whos-right-63d753d0?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "category": "stocks",
-      "published": "2026-12-02T00:00:00+00:00",
-      "summary": "\u201cSince I didn\u2019t spend any real money on the flights, he said I should split the rest of the trip\u2019s costs with him 50/50.\u201d"
-    },
-    {
-      "title": "If you invested $1,000 in Bitcoin, gold on Trump\u2019s Liberation Day, here\u2019s what it\u2019s worth today",
-      "link": "https://www.thestreet.com/crypto/markets/if-you-invested-1000-in-bitcoin-gold-on-trumps-liberation-day-heres-what-its-worth-today?.tsrc=rss",
-      "source": "Yahoo Gold Futures",
-      "category": "gold",
-      "published": "2026-12-02T00:00:00+00:00",
-      "summary": "Trump\u2019s tariff shock sent investors running for safety. One asset paid off. The other is still underwater."
-    },
-    {
-      "title": "\u2018It was 8 years of torture\u2019: My sister emptied my parents\u2019 $1.8 million estate. She did it so easily.",
-      "link": "https://www.marketwatch.com/story/we-lawyered-up-my-sister-emptied-my-parents-1-8-million-estate-heres-how-she-did-it-de404ef5?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "category": "stocks",
-      "published": "2026-12-01T23:45:00+00:00",
-      "summary": "\u201cShe had unmonitored access to their entire estate but denied taking anything.\u201d"
-    },
-    {
-      "title": "Warren Buffett, billionaire investor and Berkshire icon, dies at 96",
-      "link": "https://cointelegraph.com/news/warren-buffett-billionaire-investor-dies-at-96?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "category": "crypto",
-      "published": "2026-12-01T23:23:33+00:00",
-      "summary": "Buffett was a titan of finance and was dubbed the \u201cOracle of Omaha\u201d for his decades of business success."
-    },
-    {
-      "title": "Musk's push to acquire Starlink Mobile spectrum faces opposition from Ukrainian-Americans",
-      "link": "https://www.cnbc.com/2026/12/01/musk-push-to-buy-starlink-spectrum-in-us-opposed-by-ukrainian-americans.html",
-      "source": "CNBC Top News",
-      "category": "stocks",
-      "published": "2026-12-01T23:14:34+00:00",
-      "summary": "Ukrainian-American groups are urging the FCC to deny a SpaceX plan to acquire valuable spectrum licenses for Starlink Mobile in the U.S."
-    },
-    {
-      "title": "House passes BAAJA permitting bill sought by energy, tech sectors",
-      "link": "https://www.cnbc.com/2026/12/01/baaja-permitting-bill-house-vote-trump.html",
-      "source": "CNBC Top News",
-      "category": "stocks",
-      "published": "2026-12-01T23:04:20+00:00",
-      "summary": "The bill is highly sought by the energy and technology industries, whose fortunes are linked by the emergence of artificial intelligence."
-    },
-    {
-      "title": "QGold intersects 50.30 g/t gold over 1.0 metre at Mine Centre",
-      "link": "https://finance.yahoo.com/markets/commodities/articles/qgold-intersects-50-30-g-230000287.html?.tsrc=rss",
-      "source": "Yahoo Gold Futures",
-      "category": "gold",
-      "published": "2026-12-01T23:00:00+00:00",
-      "summary": "Phase V drilling completed with 12 holes totalling 2,753 metresTORONTO, Dec. 01, 2026 (GLOBE NEWSWIRE) -- Q-Gold Resources Ltd. (\u201cQGold\u201d or the \u201cCompany\u201d) announces initial assay results from its Phase V diamond drilling program at the Mine Centre Gold Project in Ontario, Canada."
-    },
-    {
-      "title": "All I want for Christmas is cash. How can I ask for money without sounding greedy?",
-      "link": "https://www.marketwatch.com/story/all-i-want-for-christmas-is-cash-how-can-i-ask-for-money-without-sounding-greedy-95b0ec8e?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "category": "stocks",
-      "published": "2026-12-01T22:55:00+00:00",
-      "summary": "\u2018No one knows what I want more than me, and what I want depends on so many variables.\u2019"
-    },
-    {
-      "title": "Alamos Gold: 3 Key Takeaways for Long-Term Investors",
-      "link": "https://www.fool.com/earnings/takeaways/2026/12/01/alamos-gold-3-key-takeaways-for-long-term-investors/?.tsrc=rss",
-      "source": "Yahoo Gold Futures",
-      "category": "gold",
-      "published": "2026-12-01T22:30:40+00:00",
-      "summary": "Execution on shaft commissioning at Island Gold will determine whether the company can sustain record free cash flow while doubling production."
-    },
-    {
-      "title": "Fed\u2019s Bowman warns stablecoin rules may miss GENIUS Act start date",
-      "link": "https://cointelegraph.com/news/feds-bowman-warns-stablecoin-rules-may-miss-genius-act-start-date?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "category": "crypto",
-      "published": "2026-12-01T22:25:41+00:00",
-      "summary": "While the Fed is racing to finalize its stablecoin rules, three other US regulators said they are on track ahead of the GENIUS Act\u2019s Jan. 18 effective date."
-    },
-    {
-      "title": "U.S. Senate committee signs off on Trump's SEC picks on way to final confirmation",
-      "link": "https://www.coindesk.com/policy/2026/12/01/u-s-senate-committee-signs-off-on-trump-s-sec-picks-on-way-to-final-confirmation",
+      "title": "Nvidia's General Counsel contradicts CEO Jensen Huang before Congress",
+      "link": "https://www.coindesk.com/markets/2026/12/03/nvidia-s-general-counsel-contradicts-ceo-jensen-huang-before-congress",
       "source": "CoinDesk",
       "category": "crypto",
-      "published": "2026-12-01T22:21:42+00:00",
-      "summary": "The Senate Banking Committee voted to advance a Democrat and Republican pick to join the current two Republicans on the Securities and Exchange Commission."
+      "published": "2026-12-03T04:32:15+00:00",
+      "summary": "Tim Teter's closed-door testimony clashed with the CEO's on Megaspeed and a woman accused of being a Chinese intelligence asset, lawmakers said."
+    },
+    {
+      "title": "'I did not believe Megaspeed was diverting chips to China,' Jensen Huang says ahead of public hearing",
+      "link": "https://www.cnbc.com/2026/12/03/jensen-huang-nvidia-congress-testimony.html",
+      "source": "CNBC Top News",
+      "category": "stocks",
+      "published": "2026-12-03T03:51:36+00:00",
+      "summary": "Jensen Huang disputed lawmakers' claims about chip diversion by Megaspeed and denied sharing sensitive information with Alice Huang."
+    },
+    {
+      "title": "I have a $700,000 investment account. My adviser wants me to sell my mutual funds and start tax-loss harvesting. Is that wise?",
+      "link": "https://www.marketwatch.com/story/i-have-a-700-000-investment-account-my-adviser-wants-me-to-sell-my-mutual-funds-and-start-tax-loss-harvesting-is-that-wise-16ee8191?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "category": "stocks",
+      "published": "2026-12-03T03:45:00+00:00",
+      "summary": "\u201cI\u2019ve read that this strategy is not always as successful as it sounds.\u201d"
+    },
+    {
+      "title": "Cash is getting tight again and the Dollar Index is rallying",
+      "link": "https://www.coindesk.com/markets/2026/12/03/cash-is-getting-tight-again-and-the-dollar-index-is-rallying",
+      "source": "CoinDesk",
+      "category": "crypto",
+      "published": "2026-12-03T03:30:30+00:00",
+      "summary": "Cash is getting harder to borrow in U.S. money markets, pushing short-term funding costs higher and lifting the dollar."
+    },
+    {
+      "title": "\u2018He wants to play golf\u2019: My husband broke his promise to retire by the ocean. Do I go to battle over this?",
+      "link": "https://www.marketwatch.com/story/he-wants-to-play-golf-my-husband-and-i-agreed-to-retire-to-a-condo-by-the-ocean-now-hes-changed-his-mind-6dde7a35?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "category": "stocks",
+      "published": "2026-12-03T03:30:00+00:00",
+      "summary": "\u201cHe said I\u2019m treating a conversation we had 10 years ago as a contract.\u201d"
+    },
+    {
+      "title": "We\u2019re cutting our Salesforce price target after good, but not perfect guidance",
+      "link": "https://www.cnbc.com/investingclub/2026/12/02/were-cutting-our-salesforce-price-target-after-good-but-not-perfect-guidance.html",
+      "source": "CNBC Earnings",
+      "category": "stocks",
+      "published": "2026-12-03T03:16:56+00:00",
+      "summary": "What makes Salesforce stock so incredibly frustrating is that the quarter was actually pretty good."
+    },
+    {
+      "title": "Horizon Gold eyes 2027 Gum Creek resource growth",
+      "link": "https://finance.yahoo.com/video/horizon-gold-eyes-2027-gum-025032453.html?.tsrc=rss",
+      "source": "Yahoo Gold Futures",
+      "category": "gold",
+      "published": "2026-12-03T02:50:32+00:00",
+      "summary": "Horizon Gold general manager of exploration Leigh Ryan talked with Proactive about the exploration potential of the Gum Creek Gold Project in Western Australia, the company's upcoming mineral resource update and its exploration priorities for 2027. Ryan discussed the geological c"
+    },
+    {
+      "title": "Gold slips after gains as investors await fresh U.S. jobs data",
+      "link": "https://finance.yahoo.com/markets/commodities/articles/gold-holds-modest-gains-softer-025027594.html?.tsrc=rss",
+      "source": "Yahoo Gold Futures",
+      "category": "gold",
+      "published": "2026-12-03T02:50:27+00:00",
+      "summary": "At 00:30 ET (05:30 GMT), spot gold fell 0.3% to $3,648.92 an ounce, while U.S. gold futures slipped 0.2% to $3,673.77. Spot silver advanced 1.7% to $45.2960 an ounce, while platinum gained 1.4% to $1,354.80. Spot palladium rose 0.5% to $968.25, while palladium futures edged 0.03%"
+    },
+    {
+      "title": "Global economy to add 89 million net new jobs by 2032 \u2014 but worker skills gap looms",
+      "link": "https://www.cnbc.com/2026/12/03/global-economy-jobs-skills-gap.html",
+      "source": "CNBC Top News",
+      "category": "stocks",
+      "published": "2026-12-03T02:44:30+00:00",
+      "summary": "AI will reshape millions of roles by 2032, while 64% of workers may need training to keep pace with changing job demands."
+    },
+    {
+      "title": "California becomes 14th state to sue Kalshi over sports contracts",
+      "link": "https://cointelegraph.com/news/california-becomes-14th-state-to-sue-kalshi-over-sports-contracts?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "category": "crypto",
+      "published": "2026-12-03T01:41:54+00:00",
+      "summary": "California is seeking to block Kalshi\u2019s sports contracts statewide, adding to at least 13 other states that have already brought civil cases against the company."
+    },
+    {
+      "title": "Snowflake\u2019s stock pops as blowout sales forecast outweighs earnings miss",
+      "link": "https://www.marketwatch.com/story/snowflakes-stock-pops-as-blowout-sales-forecast-outweighs-earnings-miss-d5003983?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "category": "stocks",
+      "published": "2026-12-03T01:06:00+00:00",
+      "summary": "Snowflake accelerated product-revenue growth for a fourth straight quarter, though less profitable AI workloads weighed on earnings."
+    },
+    {
+      "title": "Salesforce\u2019s stock sinks as earnings stoke Wall Street\u2019s fears about AI growth",
+      "link": "https://www.marketwatch.com/story/salesforces-stock-sinks-as-earnings-stoke-wall-streets-fears-about-ai-growth-a0e1d438?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "category": "stocks",
+      "published": "2026-12-03T01:05:00+00:00",
+      "summary": "Salesforce beat earnings and revenue estimates but projected a fourth-quarter slowdown as acquisition tailwinds fade."
+    },
+    {
+      "title": "Inside India newsletter: Why frontier AI won\u2019t break India\u2019s IT industry",
+      "link": "https://www.cnbc.com/2026/12/03/india-ai-software-niftyit-tech.html",
+      "source": "CNBC Top News",
+      "category": "stocks",
+      "published": "2026-12-03T00:34:53+00:00",
+      "summary": "The conflict between AI labs wanting to maximize token bills and services companies trying to lower the costs could work in favor of Indian IT companies."
+    },
+    {
+      "title": "What Warren Buffett can teach families about estate planning",
+      "link": "https://www.marketwatch.com/story/what-warren-buffett-can-teach-families-about-estate-planning-c5c5fe17?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "category": "stocks",
+      "published": "2026-12-03T00:24:00+00:00",
+      "summary": "As people mourn the iconic investor, they should also heed his estate-planning wisdom."
+    },
+    {
+      "title": "Nova Minerals retains ThinkEquity Buy rating with 131% upside",
+      "link": "https://www.proactiveinvestors.com/companies/news/1102861/nova-minerals-retains-thinkequity-buy-rating-with-131-upside-1102861.html?.tsrc=rss",
+      "source": "Yahoo Gold Futures",
+      "category": "gold",
+      "published": "2026-12-02T23:44:00+00:00",
+      "summary": "Nova Minerals Corp (ASX:NVA, NYSE-A:NVA) has retained a Buy rating and US$10 price target from US investment bank ThinkEquity, which sees final permitting approvals and federal infrastructure investment strengthening the development case for the company\u2019s Alaska gold and antimony"
+    },
+    {
+      "title": "AuMEGA Metals extends shallow gold beyond Window Glass Hill pit shell in Canada",
+      "link": "https://www.proactiveinvestors.com/companies/news/1102860/aumega-metals-extends-shallow-gold-beyond-window-glass-hill-pit-shell-in-canada-1102860.html?.tsrc=rss",
+      "source": "Yahoo Gold Futures",
+      "category": "gold",
+      "published": "2026-12-02T23:33:00+00:00",
+      "summary": "AuMEGA Metals Ltd (ASX:AAM, TSX-V:AUM, OTCQB:AUMMF) has extended near-surface gold mineralisation beyond the existing Window Glass Hill resource pit shell at its Cape Ray project in Newfoundland, Canada. Drill hole CPRDD26-014 returned 5 metres at 1.64 grams per tonne gold from 1"
+    },
+    {
+      "title": "How Investors May Respond To Wheaton Precious Metals Shares And Rising Gold Prices",
+      "link": "https://finance.yahoo.com/markets/commodities/articles/investors-may-respond-wheaton-precious-232134639.html?.tsrc=rss",
+      "source": "Yahoo Gold Futures",
+      "category": "gold",
+      "published": "2026-12-02T23:21:34+00:00",
+      "summary": "Wheaton Precious Metals recently presented at the 28th Annual Scotiabank Mining Conference in Toronto, highlighting its precious metals streaming and royalty exposure as gold and silver prices moved sharply higher. The sharp rally in bullion reinforced how directly Wheaton Precio"
+    },
+    {
+      "title": "How Large Gold Discovery Will Impact Alamos Gold Stock Investors",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/large-gold-discovery-impact-alamos-232021318.html?.tsrc=rss",
+      "source": "Yahoo Gold Futures",
+      "category": "gold",
+      "published": "2026-12-02T23:20:21+00:00",
+      "summary": "Alamos Gold reported 2026 drilling results at Island Gold that extended high grade mineralization over three kilometres of strike and to nearly two kilometres depth, with exploration focused on expanding Mineral Reserves and Resources near existing infrastructure. The scale of th"
+    },
+    {
+      "title": "ApeCoin drops 18% after exploiter turns 1 APE into $9.9M",
+      "link": "https://cointelegraph.com/news/apecoin-drops-18-after-exploiter-turns-1-ape-into-99m?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "category": "crypto",
+      "published": "2026-12-02T23:19:29+00:00",
+      "summary": "Yuga Labs CEO Michael Figge said the attack has pushed the amount of ApeCoin in circulation past its permanent fixed supply."
+    },
+    {
+      "title": "Lutnick says he\u2019s OK with public Senate hearing on Dec. 17: \u2018I have nothing to hide\u2019",
+      "link": "https://www.cnbc.com/2026/12/02/howard-lutnick-nvidia-china-senate-banking.html",
+      "source": "CNBC Top News",
+      "category": "stocks",
+      "published": "2026-12-02T23:16:08+00:00",
+      "summary": "Commerce Secretary Howard Lutnick is scheduled to appear before the Senate banking committee Dec. 17 about Nvidia chip exports and potential diversion to China."
+    },
+    {
+      "title": "Salesforce stock sinks 10% on weak earnings and revenue forecast",
+      "link": "https://www.cnbc.com/2026/12/02/salesforce-crm-q3-earnings-report-2027.html",
+      "source": "CNBC Top News",
+      "category": "stocks",
+      "published": "2026-12-02T23:09:21+00:00",
+      "summary": "Salesforce beat on the top and bottom lines but issued a disappointing forecast for the current quarter."
     }
   ]
 }
