@@ -1,10 +1,10 @@
 {
-  "generated": "2026-12-05T06:26:00+00:00",
+  "generated": "2026-12-06T06:26:08+00:00",
   "window_days": 3,
   "counts": {
-    "stocks": 14,
-    "crypto": 9,
-    "gold": 7
+    "stocks": 15,
+    "crypto": 7,
+    "gold": 8
   },
   "sources": [
     {
@@ -29,7 +29,7 @@
       "name": "CNBC Earnings",
       "category": "stocks",
       "status": "ok",
-      "items": 4
+      "items": 2
     },
     {
       "name": "CoinDesk",
@@ -58,244 +58,244 @@
   ],
   "items": [
     {
-      "title": "How Investors May Respond To Snowline Gold (TSX:SGD) Yukon Land Expansion",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/investors-may-respond-snowline-gold-031924476.html?.tsrc=rss",
+      "title": "From drugmakers to IVF clinics, cyberattacks put sensitive patient data at risk",
+      "link": "https://www.cnbc.com/2026/12/06/cyber-attacks-health-pharma-patients.html",
+      "source": "CNBC Top News",
+      "category": "stocks",
+      "published": "2026-12-06T06:00:01+00:00",
+      "summary": "A growing list of healthcare cyber breaches this year shows how often sensitive patient records can end up in hackers\u2019 hands, even when operations keep running."
+    },
+    {
+      "title": "AI is changing engineering\u2019s grunt work. Could that help solve its skills shortage?",
+      "link": "https://www.cnbc.com/2026/12/06/ai-engineering-jobs-career-work.html",
+      "source": "CNBC Top News",
+      "category": "stocks",
+      "published": "2026-12-06T06:00:01+00:00",
+      "summary": "The increasing use of technologies like AI, drones and digital twins is changing the engineering profession."
+    },
+    {
+      "title": "3 Gold Stocks To Watch In December 2026",
+      "link": "https://finance.yahoo.com/markets/commodities/articles/3-gold-stocks-watch-december-020954259.html?.tsrc=rss",
       "source": "Yahoo Gold Futures",
       "category": "gold",
-      "published": "2026-12-05T03:19:24+00:00",
-      "summary": "Snowline Gold acquired two Yukon mineral claim portfolios near its Rogue Project from Trailbreaker Resources and Trifecta Gold, lifting its 100%-owned land position by 42% to more than 500,000 ha with additional ground that hosts historical high grade gold intercepts and multi me"
+      "published": "2026-12-06T02:09:54+00:00",
+      "summary": "Interest rates are back in focus as the US Federal Reserve prepares for its December meeting and investors weigh the cost of holding cash against inflation that remains stubborn. Price uncertainty often sends people looking for assets that can help preserve purchasing power. That"
     },
     {
-      "title": "Why Nvidia\u2019s CEO says he cut off contact with Alice Huang \u2014 and other takeaways from his House testimony",
-      "link": "https://www.marketwatch.com/story/jensen-huang-said-i-do-not-recall-more-than-100-times-in-house-testimony-and-other-new-takeaways-3fbb2560?mod=mw_rss_topstories",
+      "title": "Jensen Huang\u2019s Senate performance was revealing \u2014 but not because of his answers",
+      "link": "https://www.marketwatch.com/story/jensen-huangs-senate-performance-was-revealing-but-not-because-of-his-answers-f7c74bd3?mod=mw_rss_topstories",
       "source": "MarketWatch",
       "category": "stocks",
-      "published": "2026-12-05T03:07:00+00:00",
-      "summary": "Transcript of closed-door hearing released moments after Nvidia acknowledged delay of a key filing."
+      "published": "2026-12-05T22:00:00+00:00",
+      "summary": "The man once regarded as an AI kingpin seemed gray, ordinary and humbled."
     },
     {
-      "title": "Bitcoin falls below $42,000, leaving leveraged traders and bitcoin-backed borrowers exposed",
-      "link": "https://www.coindesk.com/business/2026/12/04/bitcoin-falls-below-usd42-000-leaving-leveraged-traders-and-bitcoin-backed-borrowers-exposed",
-      "source": "CoinDesk",
-      "category": "crypto",
-      "published": "2026-12-05T02:11:09+00:00",
-      "summary": "The Fear & Greed index hit an 8 \u2014 extreme fear \u2014 as vague cryptography scares and dropping tech stocks pulled down crypto prices."
-    },
-    {
-      "title": "You will soon be able to trade stocks almost all day long. What to know about the new 23/5 trading.",
-      "link": "https://www.marketwatch.com/story/you-will-soon-be-able-to-trade-stocks-almost-all-day-long-what-to-know-about-the-new-23-5-trading-ed3cc239?mod=mw_rss_topstories",
-      "source": "MarketWatch",
+      "title": "Former Army Maj. Nidal Hasan executed by firing squad at Fort Hood, where he killed 13 people",
+      "link": "https://www.cnbc.com/2026/12/05/nidal-hasan-executed-firing-squad-fort-hood.html",
+      "source": "CNBC Top News",
       "category": "stocks",
-      "published": "2026-12-05T02:02:00+00:00",
-      "summary": "Nasdaq, NYSE Arca will add an overnight session that expands trading to 23 hours."
+      "published": "2026-12-05T21:33:46+00:00",
+      "summary": "The U.S. Army executed Nidal Hasan by firing squad at 2 p.m. EST on Saturday at Fort Hood, Texas. The Supreme Court denied his bid to delay the execution."
+    },
+    {
+      "title": "Want to give gold as a gift? Here's what to know before you buy",
+      "link": "https://www.usatoday.com/story/money/money-management/investing/2026/12/05/giving-gold-gift-christmas/93090659007/?.tsrc=rss",
+      "source": "Yahoo Gold Futures",
+      "category": "gold",
+      "published": "2026-12-05T20:28:29+00:00",
+      "summary": "Gold can make a memorable holiday gift, but costs go beyond the spot price. Learn about coins, bars, taxes, sellers and resale value before buying."
     },
     {
       "title": "I have a $700,000 investment account. My adviser wants me to sell my mutual funds and start tax-loss harvesting. Is that wise?",
       "link": "https://www.marketwatch.com/story/i-have-a-700-000-investment-account-my-adviser-wants-me-to-sell-my-mutual-funds-and-start-tax-loss-harvesting-is-that-wise-16ee8191?mod=mw_rss_topstories",
       "source": "MarketWatch",
       "category": "stocks",
-      "published": "2026-12-05T01:45:00+00:00",
+      "published": "2026-12-05T20:00:00+00:00",
       "summary": "\u201cI\u2019ve read that this strategy is not always as successful as it sounds.\u201d"
     },
     {
-      "title": "Margin calls are going out across the industry as bitcoin nosedives, Maple Finance says",
-      "link": "https://www.coindesk.com/business/2026/12/04/margin-calls-are-going-out-across-the-industry-as-bitcoin-nosedives-maple-finance-says",
-      "source": "CoinDesk",
-      "category": "crypto",
-      "published": "2026-12-05T01:33:03+00:00",
-      "summary": "The crypto asset manager says its institutional borrowers have all been responsive so far."
-    },
-    {
-      "title": "Triple Flag Precious Metals (TSX:TFPM) Stock May Be 34% Undervalued On Cash Flow Momentum",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/triple-flag-precious-metals-tsx-011024497.html?.tsrc=rss",
-      "source": "Yahoo Gold Futures",
-      "category": "gold",
-      "published": "2026-12-05T01:10:24+00:00",
-      "summary": "Triple Flag Precious Metals has turned a lot of early believers into long term winners, and the latest focus on its operating cash flows puts the current share price under a brighter light. With the stock now trading around $44.89, the key issue is how well that tag lines up with"
-    },
-    {
-      "title": "Custody firm Anchorage says it was never Trump Media's bitcoin custodian, despite SEC filings",
-      "link": "https://www.coindesk.com/markets/2026/12/04/custody-firm-anchorage-says-it-was-never-trump-media-s-bitcoin-custodian-despite-sec-filings",
-      "source": "CoinDesk",
-      "category": "crypto",
-      "published": "2026-12-04T23:59:34+00:00",
-      "summary": "Trump Media twice announced that Anchorage would safeguard its bitcoin. The crypto bank says it never provided custody services to the company."
-    },
-    {
-      "title": "Trump Media reportedly hit by margin call on bitcoin-backed $200 million loan",
-      "link": "https://www.coindesk.com/markets/2026/12/04/trump-media-hit-reportedly-hit-by-margin-call-on-bitcoin-backed-usd200-million-loan",
-      "source": "CoinDesk",
-      "category": "crypto",
-      "published": "2026-12-04T23:51:40+00:00",
-      "summary": "Trump Media borrowed $200 million from Blockchain.com earlier this week, but bitcoin's steep plunge since triggered a $25 million margin call on Friday evening, Reuters reported."
-    },
-    {
-      "title": "The S&P 500 is shaking up its ranks, adding these stocks from the energy and healthcare sectors",
-      "link": "https://www.marketwatch.com/story/the-s-p-500-is-shaking-up-its-ranks-adding-these-stocks-from-the-energy-and-healthcare-sectors-70dc83f4?mod=mw_rss_topstories",
+      "title": "My husband covers his dad\u2019s housing costs while his sister lives there rent-free. Can we evict her when their father dies?",
+      "link": "https://www.marketwatch.com/story/my-husband-60-maintains-his-dads-house-his-sister-lives-there-for-free-can-we-evict-her-when-their-father-dies-e8c33053?mod=mw_rss_topstories",
       "source": "MarketWatch",
       "category": "stocks",
-      "published": "2026-12-04T23:38:00+00:00",
-      "summary": "Cheniere Energy and Roivant Sciences will join the S&P 500 on Dec. 21."
+      "published": "2026-12-05T19:00:00+00:00",
+      "summary": "\u201cHis sister, 50, still lives at home and has never paid for rent, utilities or groceries.\u201d"
     },
     {
       "title": "\u2018It was 8 years of torture\u2019: My sister emptied my parents\u2019 $1.8 million estate. She did it so easily.",
       "link": "https://www.marketwatch.com/story/we-lawyered-up-my-sister-emptied-my-parents-1-8-million-estate-heres-how-she-did-it-de404ef5?mod=mw_rss_topstories",
       "source": "MarketWatch",
       "category": "stocks",
-      "published": "2026-12-04T23:30:00+00:00",
+      "published": "2026-12-05T18:00:00+00:00",
       "summary": "\u201cShe had unmonitored access to their entire estate but denied taking anything.\u201d"
     },
     {
-      "title": "Did Record Quarterly Results Just Shift Equinox Gold's (TSX:EQX) Investment Narrative?",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/did-record-quarterly-results-just-231601318.html?.tsrc=rss",
-      "source": "Yahoo Gold Futures",
-      "category": "gold",
-      "published": "2026-12-04T23:16:01+00:00",
-      "summary": "Equinox Gold reported record Q3 2026 revenue and adjusted EBITDA after combining with Orla Mining, supported by production of more than 237,000 ounces of gold and sales of about 248,000 ounces. The CEO described these quarterly numbers as early evidence of Equinox Gold\u2019s shift to"
-    },
-    {
-      "title": "Can Hochschild Mining (LSE:HOC) Stay Below Fair Value After Record Revenue?",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/hochschild-mining-lse-hoc-stay-231527291.html?.tsrc=rss",
-      "source": "Yahoo Gold Futures",
-      "category": "gold",
-      "published": "2026-12-04T23:15:27+00:00",
-      "summary": "Hochschild Mining has delivered a very large 3 year share price gain, so the live question now is whether that move still lines up with what its earnings can support. A year that includes both double digit declines and shorter bursts of strength only sharpens the focus on what in"
-    },
-    {
-      "title": "Torex Resources (TSX:TXR) Shelf Filing Puts Its Undervalued Narrative Back In Focus",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/torex-resources-tsx-txr-shelf-231344426.html?.tsrc=rss",
-      "source": "Yahoo Gold Futures",
-      "category": "gold",
-      "published": "2026-12-04T23:13:44+00:00",
-      "summary": "Torex Resources (TSX:TXR) has filed a $750 million omnibus shelf registration covering common shares, debt, subscription receipts, warrants, and units. This provides the miner with a flexible framework for potential future financing moves. Investors have already been pricing in T"
-    },
-    {
-      "title": "Fitch affirms Cote d\u2019Ivoire at \u2019BB\u2019 with stable outlook on strong growth",
-      "link": "https://finance.yahoo.com/economy/articles/fitch-affirms-cote-d-ivoire-230854084.html?.tsrc=rss",
-      "source": "Yahoo Gold Futures",
-      "category": "gold",
-      "published": "2026-12-04T23:08:54+00:00",
-      "summary": "Investing.com -- Fitch Ratings affirmed C\u00f4te d'Ivoire\u2019s Long-Term Issuer Default Ratings at 'BB' with a Stable Outlook on Friday, balancing robust macroeconomic momentum and improving regional reserves against elevated debt-servicing costs and near-term fiscal slippage. The decis"
-    },
-    {
-      "title": "Kraken parent Payward clears key hurdle to become U.S. crypto trust bank",
-      "link": "https://www.coindesk.com/policy/2026/12/04/kraken-parent-payward-clears-key-hurdle-to-become-u-s-crypto-trust-bank",
+      "title": "Bitcoin rebounds to $44,600 as OpenAI, Anthropic downplay encryption threat",
+      "link": "https://www.coindesk.com/markets/2026/12/05/bitcoin-rebounds-to-usd44-600-as-openai-anthropic-downplay-encryption-threat",
       "source": "CoinDesk",
       "category": "crypto",
-      "published": "2026-12-04T23:08:22+00:00",
-      "summary": "The proposed trust bank would offer federally regulated crypto custody to institutions and individuals."
+      "published": "2026-12-05T17:56:00+00:00",
+      "summary": "OpenAI researcher Dan Roberts and Chief Research Officer Mark Chen confirmed that underlying mathematical weaknesses in internet encryption are not new."
     },
     {
-      "title": "Nvidia\u2019s stock falls further as 10-Q filing is delayed due to \u2018material weaknesses\u2019 in its protocols",
-      "link": "https://www.marketwatch.com/story/nvidias-stock-slides-as-report-says-the-company-may-miss-its-10-q-filing-deadline-2075860f?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "category": "stocks",
-      "published": "2026-12-04T23:08:00+00:00",
-      "summary": "The company says senior leaders \u201cfailed to set an appropriate tone.\u201d"
+      "title": "Gold is changing in a way that could surprise seasoned investors",
+      "link": "https://www.thestreet.com/investing/gold-is-changing-in-a-way-that-could-surprise-seasoned-investors?.tsrc=rss",
+      "source": "Yahoo Gold Futures",
+      "category": "gold",
+      "published": "2026-12-05T17:47:00+00:00",
+      "summary": "Gold\u2019s reputation as the calm corner of a portfolio is being tested."
     },
     {
-      "title": "Here\u2019s what lies ahead for Berkshire Hathaway after the passing of Warren Buffett, legendary investor and MarketWatch fan",
-      "link": "https://www.marketwatch.com/story/heres-what-lies-ahead-for-berkshire-hathaway-after-the-passing-of-warren-buffett-legendary-investor-and-marketwatch-fan-302e0a6f?mod=mw_rss_topstories",
-      "source": "MarketWatch",
+      "title": "Trump just signed a law to speed up energy projects. What it means for consumers and businesses",
+      "link": "https://www.cnbc.com/2026/12/05/baaja-permitting-law-energy-data-centers.html",
+      "source": "CNBC Top News",
       "category": "stocks",
-      "published": "2026-12-04T23:07:00+00:00",
-      "summary": "Also in Weekend Reads: What\u2019s ahead for the Nvidia saga, cybersecurity ups and downs, and advice from the Moneyist."
+      "published": "2026-12-05T16:58:33+00:00",
+      "summary": "A new measure signed into law by President Donald Trump could speed up the federal permitting timeline. These groups are likely to benefit from it."
     },
     {
       "title": "\u2018He wants to play golf\u2019: My husband broke his promise to retire by the ocean. Do I go to battle over this?",
       "link": "https://www.marketwatch.com/story/he-wants-to-play-golf-my-husband-and-i-agreed-to-retire-to-a-condo-by-the-ocean-now-hes-changed-his-mind-6dde7a35?mod=mw_rss_topstories",
       "source": "MarketWatch",
       "category": "stocks",
-      "published": "2026-12-04T23:01:00+00:00",
+      "published": "2026-12-05T16:30:00+00:00",
       "summary": "\u201cHe said I\u2019m treating a conversation we had 10 years ago as a contract.\u201d"
     },
     {
-      "title": "Jensen Huang to testify at closed-door House Intelligence hearing Dec. 10, committee says",
-      "link": "https://www.cnbc.com/2026/12/04/jensen-huang-nvidia-testimony-congress-intelligence.html",
-      "source": "CNBC Top News",
+      "title": "My wife and I have $4 million in a traditional 401(k) after 50 years of marriage. How do we avoid a huge tax bill?",
+      "link": "https://www.marketwatch.com/story/we-have-4-million-in-a-traditional-401-k-after-50-years-of-marriage-do-we-face-astronomical-taxes-013b38b6?mod=mw_rss_topstories",
+      "source": "MarketWatch",
       "category": "stocks",
-      "published": "2026-12-04T22:49:55+00:00",
-      "summary": "Nvidia CEO Jensen Huang is embroiled in a scandal over an affair with a suspected Chinese spy who was an executive at Megaspeed, a Nvidia customer."
+      "published": "2026-12-05T16:16:00+00:00",
+      "summary": "\u201cBetween my pension and Social Security, we have an income of about $7,600 a month.\u201d"
     },
     {
-      "title": "Why Metaplanet might sell Bitcoin to buy back its stock",
-      "link": "https://cointelegraph.com/news/why-metaplanet-might-sell-bitcoin-to-buy-back-its-stock?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
+      "title": "Iran restricts bank withdrawals at 8 crypto exchanges as rial weakens against dollar",
+      "link": "https://www.coindesk.com/business/2026/12/05/iran-restricts-bank-withdrawals-at-8-crypto-exchanges-as-rial-weakens-against-dollar",
+      "source": "CoinDesk",
       "category": "crypto",
-      "published": "2026-12-04T22:46:06+00:00",
-      "summary": "Buying back discounted shares could leave Metaplanet with fewer coins in its treasury but more Bitcoin behind each remaining share."
+      "published": "2026-12-05T16:10:48+00:00",
+      "summary": "The crackdown comes as annual inflation reaches 80% and the rial weakens past 3 million per dollar."
+    },
+    {
+      "title": "\u2018We live on a pension and Social Security\u2019: My wife and I are financially secure, but we\u2019re afraid to touch our nest egg. What\u2019s wrong with us?",
+      "link": "https://www.marketwatch.com/story/we-have-4-000-a-month-in-interest-we-dont-even-touch-im-66-and-financially-secure-why-is-it-so-hard-to-spend-money-af7e04f1?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "category": "stocks",
+      "published": "2026-12-05T16:01:00+00:00",
+      "summary": "\u201cCombined, our accounts generate about $4,000 a month in bond and money-market interest.\u201d"
+    },
+    {
+      "title": "UBS Lowers Near-Term Gold Price Forecasts but Maintains $5,000 Target for End of 2027",
+      "link": "https://investorshub.advfn.com/market-news/article/41241/ubs-lowers-near-term-gold-price-forecasts-but-maintains-5000-target-for-end-of-2027?.tsrc=rss",
+      "source": "Yahoo Gold Futures",
+      "category": "gold",
+      "published": "2026-12-05T15:53:12+00:00",
+      "summary": "UBS has reduced its near-term gold price forecasts following weaker-than-expected performance in 2026, citing elevated real interest rates, US dollar strength and changing investor preferences. However, the Swiss bank has maintained its longer-term recovery outlook, including its"
+    },
+    {
+      "title": "Bitcoin trades below $41,000, cut in half in one month from AI encryption fears",
+      "link": "https://www.cnbc.com/2026/12/05/bitcoin-ai-encryption-quantum-risk.html",
+      "source": "CNBC Top News",
+      "category": "stocks",
+      "published": "2026-12-05T15:23:35+00:00",
+      "summary": "Bitcoin appears to be facing an existential crisis from the threat of artificial intelligence cracking its encryption and it's not letting up over the weekend."
+    },
+    {
+      "title": "Trump names Michael Waltz as White House press secretary",
+      "link": "https://www.cnbc.com/2026/12/05/trump-names-michael-waltz-as-white-house-press-secretary.html",
+      "source": "CNBC Top News",
+      "category": "stocks",
+      "published": "2026-12-05T15:01:02+00:00",
+      "summary": "Michael Waltz, the current U.S. Ambassador to the U.N., was named by President Donald Trump as the next White House press secretary."
     },
     {
       "title": "Here\u2019s what happened in crypto today",
       "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "Cointelegraph",
       "category": "crypto",
-      "published": "2026-12-04T22:28:34+00:00",
+      "published": "2026-12-05T14:31:00+00:00",
       "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation."
     },
     {
-      "title": "Gold Rebounds as Weak Jobs Report Complicates Fed Outlook",
-      "link": "https://finance.yahoo.com/markets/commodities/articles/gold-rebounds-weak-jobs-report-221318132.html?.tsrc=rss",
+      "title": "FinCEN delays U.S. transfer ban on crypto exchange MEXC over money laundering concerns",
+      "link": "https://www.coindesk.com/business/2026/12/05/fincen-delays-u-s-transfer-ban-on-crypto-exchange-mexc-over-money-laundering-concerns",
+      "source": "CoinDesk",
+      "category": "crypto",
+      "published": "2026-12-05T14:28:51+00:00",
+      "summary": "The Treasury alleges MEXC facilitated at least $16 billion in illicit transactions over five years."
+    },
+    {
+      "title": "Binance announces post-quantum upgrade for blockchain security",
+      "link": "https://cointelegraph.com/news/binance-announces-post-quantum-upgrade-for-blockchain-security?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "category": "crypto",
+      "published": "2026-12-05T14:23:00+00:00",
+      "summary": "The plan includes a cold-wallet migration and at least $10 million for blockchain security work."
+    },
+    {
+      "title": "Pan American Silver: A Beaten-Down Miner With Exposure to Gold and Silver",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/pan-american-silver-beaten-down-141934822.html?.tsrc=rss",
       "source": "Yahoo Gold Futures",
       "category": "gold",
-      "published": "2026-12-04T22:13:18+00:00",
-      "summary": "Happy Friday, traders. Welcome to our weekly market wrap, where we look back at the last five trading days and the economic data, market news, and headlines that have shaped gold prices and other key correlated assets."
+      "published": "2026-12-05T14:19:34+00:00",
+      "summary": "We just covered the 10 Oversold Dividend Stocks To Buy for 2027 and Pan American Silver Corp. (NYSE:PAAS) ranks 9th on our list. Investors are looking for signs that the sharp selloff in US shares is drawing to a close, with the implication that it may be a good time to buy the e"
     },
     {
-      "title": "FinCEN delays MEXC transfer ban by 30 days as exchange seeks resolution",
-      "link": "https://cointelegraph.com/news/fincen-delays-mexc-transfer-ban-30-days-exchange-seeks-resolution?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "title": "Tired of AI whiplash? Buy these 4 \u2018chokepoint\u2019 stocks instead, according to one fund manager.",
+      "link": "https://www.marketwatch.com/story/tired-of-ai-whiplash-buy-these-4-chokepoint-stocks-instead-according-to-one-fund-manager-49d48298?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "category": "stocks",
+      "published": "2026-12-05T13:31:00+00:00",
+      "summary": "From TSMC to two under-the-radar Japanese robotics companies, here is how one money manager is playing the physical AI buildout."
+    },
+    {
+      "title": "Stablecoin demand lowers U.S. Treasury yields and lifts the dollar: BIS paper",
+      "link": "https://www.coindesk.com/business/2026/12/03/stablecoin-demand-lowers-u-s-treasury-yields-and-lifts-the-dollar-bis-paper",
+      "source": "CoinDesk",
+      "category": "crypto",
+      "published": "2026-12-05T13:00:00+00:00",
+      "summary": "The dollar gained about 0.3% against a broad basket of currencies, reflecting a pattern consistent with foreign demand for U.S. assets."
+    },
+    {
+      "title": "What net worth puts you in America\u2019s upper, middle and lower class in 2027? (Biggest update of the decade: Check now)",
+      "link": "https://finance.yahoo.com/economy/articles/net-worth-puts-america-upper-124500630.html?.tsrc=rss",
+      "source": "Yahoo Gold Futures",
+      "category": "gold",
+      "published": "2026-12-05T12:45:00+00:00",
+      "summary": "The latest data from the Federal Reserve paints a clearer picture of American wealth in 2027."
+    },
+    {
+      "title": "Dr. Oz says seniors leave pharmacies \u2018empty-handed\u2019 as Medicare unveils $9.2B drug savings plan. What it means for you",
+      "link": "https://finance.yahoo.com/healthcare/articles/dr-oz-says-seniors-leave-121500032.html?.tsrc=rss",
+      "source": "Yahoo Gold Futures",
+      "category": "gold",
+      "published": "2026-12-05T12:15:00+00:00",
+      "summary": "With Medicare's annual open enrollment period ending Dec. 7, seniors have just days left to make important decisions."
+    },
+    {
+      "title": "Jensen Huang\u2019s drubbing in Washington has open-source AI developers on edge",
+      "link": "https://www.cnbc.com/2026/12/05/jensen-huang-dc-hearings-china-open-weight-ai-models.html",
+      "source": "CNBC Top News",
+      "category": "stocks",
+      "published": "2026-12-05T12:00:01+00:00",
+      "summary": "Nvidia's Jensen Huang has been a champion of open-source AI. His scandal has the community concerned about the technology's future."
+    },
+    {
+      "title": "Robert Kiyosaki says \u2018weak hands\u2019 are selling gold after a 30% crash, but he and central banks are buying. Should you?",
+      "link": "https://finance.yahoo.com/markets/commodities/articles/robert-kiyosaki-says-weak-hands-104500481.html?.tsrc=rss",
+      "source": "Yahoo Gold Futures",
+      "category": "gold",
+      "published": "2026-12-05T10:45:00+00:00",
+      "summary": "Gold\u2019s dramatic plunge has rattled investors, but the Rich Dad Poor Dad author sees an opportunity. Here\u2019s why he\u2019s buying while others are selling."
+    },
+    {
+      "title": "Bronx man charged with $6M crypto theft in Coinbase impersonation fraud",
+      "link": "https://cointelegraph.com/news/bronx-man-charged-with-6m-crypto-theft-in-coinbase-impersonation-fraud?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "Cointelegraph",
       "category": "crypto",
-      "published": "2026-12-04T21:48:33+00:00",
-      "summary": "The US Treasury\u2019s order restricting transfers involving MEXC will now take effect on Jan. 9, 2027, with all other provisions remaining unchanged."
-    },
-    {
-      "title": "Bitcoin faces a race against time to prepare for quantum threat",
-      "link": "https://www.cnbc.com/2026/12/04/bitcoin-faces-a-race-against-time-to-prepare-for-quantum-threat.html",
-      "source": "CNBC Top News",
-      "category": "stocks",
-      "published": "2026-12-04T21:28:07+00:00",
-      "summary": "The challenge for Bitcoin is not just cracking the quantum problem, but getting its decentralized community to agree on a solution and put it into action."
-    },
-    {
-      "title": "Binance warns Chrome flaw could expose Android users\u2019 saved passwords",
-      "link": "https://cointelegraph.com/news/binance-warns-chrome-flaw-could-expose-android-users-saved-passwords?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "category": "crypto",
-      "published": "2026-12-04T21:18:52+00:00",
-      "summary": "Binance urged Android users to update their software, warning that opening a malicious webpage could trigger a Chrome flaw unrelated to its systems."
-    },
-    {
-      "title": "10-year Treasury yield slides after unexpected November decline in jobs",
-      "link": "https://www.cnbc.com/2026/12/04/treasury-yields-bonds-fed.html",
-      "source": "CNBC Top News",
-      "category": "stocks",
-      "published": "2026-12-04T21:11:46+00:00",
-      "summary": "Treasury yields were lower on Friday as the economy unexpectedly lost 6,000 jobs in November."
-    },
-    {
-      "title": "Bitcoin drops below $50,000 for the first time in 2 years on fears AI will crack its encryption",
-      "link": "https://www.cnbc.com/2026/12/04/bitcoin-price-today-quantum-fears.html",
-      "source": "CNBC Top News",
-      "category": "stocks",
-      "published": "2026-12-04T20:52:36+00:00",
-      "summary": "Bitcoin saw its \"largest capitulation day ever,\" on Thursday, according to data platform Glassnode, with holders realizing $4 billion in losses."
-    },
-    {
-      "title": "OpenAI tells employees it must \u2018lean into the pressures\u2019 of being public company",
-      "link": "https://www.cnbc.com/2026/12/04/openai-tells-employees-it-must-lean-into-the-pressures-of-being-public-company.html",
-      "source": "CNBC Top News",
-      "category": "stocks",
-      "published": "2026-12-04T20:51:32+00:00",
-      "summary": "Brockman's memo comes as OpenAI is gearing up for a potentially massive IPO that is expected to take place next year."
-    },
-    {
-      "title": "John Bolton, former Trump advisor, sentenced to six months in prison for retaining defense info",
-      "link": "https://www.cnbc.com/2026/12/04/john-bolton-sentencing-trump-defense-information.html",
-      "source": "CNBC Top News",
-      "category": "stocks",
-      "published": "2026-12-04T20:44:17+00:00",
-      "summary": "Prosecutors sought a prison term of five years for John Bolton, the former Trump White House advisor who once served as U.S. ambassador to the United Nations."
+      "published": "2026-12-05T10:23:00+00:00",
+      "summary": "The suspect and his co-conspirators allegedly stole crypto from more than 50 Coinbase customers by impersonating support staff, federal prosecutors said."
     }
   ]
 }
