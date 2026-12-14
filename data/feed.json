@@ -1,10 +1,10 @@
 {
-  "generated": "2026-12-13T06:30:14+00:00",
+  "generated": "2026-12-14T06:43:15+00:00",
   "window_days": 3,
   "counts": {
     "stocks": 14,
-    "crypto": 8,
-    "gold": 8
+    "crypto": 10,
+    "gold": 6
   },
   "sources": [
     {
@@ -29,7 +29,7 @@
       "name": "CNBC Earnings",
       "category": "stocks",
       "status": "ok",
-      "items": 1
+      "items": 0
     },
     {
       "name": "CoinDesk",
@@ -53,249 +53,249 @@
       "name": "Yahoo GLD",
       "category": "gold",
       "status": "ok",
-      "items": 4
+      "items": 2
     }
   ],
   "items": [
     {
-      "title": "Gold price outlook for 2027: can prices recover after a 16% fall through November?",
-      "link": "https://www.euronews.com/2026/12/13/gold-price-in-2027-analysts-expect-a-narrow-range-or-a-rise-after-the-2026-correction?.tsrc=rss",
-      "source": "Yahoo Gold Futures",
-      "category": "gold",
-      "published": "2026-12-13T06:16:56+00:00",
-      "summary": "The gold price chart for 2026 resembles a rollercoaster track. First, the price hit a record high, then it plunged. Will next year bring calm to the gold market?View on euronews"
-    },
-    {
-      "title": "3 Gold Mining Stocks With Return On Equity Over 25%",
-      "link": "https://finance.yahoo.com/markets/commodities/articles/3-gold-mining-stocks-return-041238737.html?.tsrc=rss",
-      "source": "Yahoo Gold Futures",
-      "category": "gold",
-      "published": "2026-12-13T04:12:38+00:00",
-      "summary": "The Federal Reserve now signals interest rates could stay elevated into 2027, which keeps borrowing costs higher and puts pressure on weaker balance sheets. Stronger producers in any sector with low operating costs and solid finances can be better placed to ride out that backdrop"
-    },
-    {
-      "title": "\u2018I work full time\u2019: I have a $4,000-a-month income and $146,000 in debt. At 69, how do I dig myself out of this hole?",
-      "link": "https://www.marketwatch.com/story/i-work-full-time-im-69-have-a-4-000-a-month-income-and-146-000-in-debt-how-do-i-recover-5d2af4ac?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "category": "stocks",
-      "published": "2026-12-12T23:00:00+00:00",
-      "summary": "\u201cI have $164,000 in equity in my home and own a piece of land valued at $60,000.\u201d"
-    },
-    {
-      "title": "I\u2019m 55, inherited an $850,000 IRA and owe $300,000 on my house at 5.5%. Should I pay off my mortgage?",
-      "link": "https://www.marketwatch.com/story/im-55-inherited-an-850-000-ira-and-owe-300-000-on-my-house-at-5-5-should-i-pay-off-my-mortgage-d7673123?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "category": "stocks",
-      "published": "2026-12-12T22:45:00+00:00",
-      "summary": "\u201cThis is a luxury problem, I know, but I don\u2019t want to blow this opportunity.\u201d"
-    },
-    {
-      "title": "I\u2019m giving my grandkids money when they turn 25 \u2014 and the rest when I die. Is that a good plan?",
-      "link": "https://www.marketwatch.com/story/im-68-and-giving-my-grandkids-money-when-they-turn-25-and-the-rest-when-i-die-heres-why-7b23e4a9?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "category": "stocks",
-      "published": "2026-12-12T22:30:00+00:00",
-      "summary": "\u201cI finally decided on two separate brokerage accounts.\u201d"
-    },
-    {
-      "title": "Trump signs funding bill to avoid government shutdown",
-      "link": "https://www.cnbc.com/2026/12/12/trump-signs-funding-bill-to-avoid-government-shutdown.html",
+      "title": "Meta outage disrupts Instagram, Facebook and WhatsApp",
+      "link": "https://www.cnbc.com/2026/12/14/facebook-instagram-down-meta-outage.html",
       "source": "CNBC Top News",
       "category": "stocks",
-      "published": "2026-12-12T22:01:53+00:00",
-      "summary": "President Donald Trump signed a stopgap measure to fund many government agencies through mid-March."
+      "published": "2026-12-14T06:41:02+00:00",
+      "summary": "Images were unable to be sent via WhatsApp, while Instagram profiles were refreshing into what a new user would see."
     },
     {
-      "title": "Trump expected to sign Vietnam trade deal and meet China's Xi at G20 summit",
-      "link": "https://www.cnbc.com/2026/12/12/trump-expected-to-sign-vietnam-trade-deal-meet-xi-at-g20-summit.html",
+      "title": "Bitcoin\u2019s forced selling is over, says analyst who called the crash from $126,000",
+      "link": "https://www.coindesk.com/markets/2026/12/14/bitcoin-s-forced-selling-is-over-says-analyst-who-called-the-crash-from-usd126-000",
+      "source": "CoinDesk",
+      "category": "crypto",
+      "published": "2026-12-14T06:29:54+00:00",
+      "summary": "Renewed ETF inflows and declining implied volatility suggest the worst may be behind us, 10x Research said."
+    },
+    {
+      "title": "Nvidia should do the chip sector a favor and cut its guidance, Klay\u2019s Aadil Ebrahim says",
+      "link": "https://www.cnbc.com/2026/12/14/an-nvidia-guidance-cut-could-help-chip-stocks-find-a-floor-klay-group.html",
       "source": "CNBC Top News",
       "category": "stocks",
-      "published": "2026-12-12T20:28:14+00:00",
-      "summary": "President Donald Trump is expected to sign a trade deal with Vietnam on Monday at the G20 summit in Florida."
+      "published": "2026-12-14T06:28:19+00:00",
+      "summary": "Nvidia cutting its forecast for 2027 revenue growth from 75% to between 55% and 60% could reset investor expectations and help the chip stocks find a bottom."
     },
     {
-      "title": "The Iran war is costing American families $2,340 each. The Fed\u2019s rate hikes could make things worse.",
-      "link": "https://www.marketwatch.com/story/the-iran-war-is-costing-american-families-2-340-each-the-feds-rate-hikes-could-make-things-worse-098c7a97?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "category": "stocks",
-      "published": "2026-12-12T19:50:00+00:00",
-      "summary": "Americans have felt inflation at the gas pump, grocery store and just about everywhere else since the Iran war began."
-    },
-    {
-      "title": "Over 65? You have 2 years left to convert to a Roth with this tax break.",
-      "link": "https://www.marketwatch.com/story/over-65-you-have-2-years-left-to-convert-to-a-roth-with-this-tax-break-a7a2bf3a?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "category": "stocks",
-      "published": "2026-12-12T19:16:00+00:00",
-      "summary": "The case against converting disregards an expiring tax break and what tax rates may be in the future"
-    },
-    {
-      "title": "V\u00e5r Energi (OB:VAR) Starts Balder Output As Undervalued Narrative Faces A Test",
-      "link": "https://finance.yahoo.com/energy/articles/v-r-energi-ob-var-191408636.html?.tsrc=rss",
-      "source": "Yahoo Gold Futures",
-      "category": "gold",
-      "published": "2026-12-12T19:14:08+00:00",
-      "summary": "V\u00e5r Energi (OB:VAR) has started production from the Balder Phase VI project in the North Sea, adding new barrels through the Jotun FPSO and sustaining output from the broader Balder area. V\u00e5r Energi\u2019s latest Balder milestone lands after a sharp pullback in the NOK42.09 share pric"
-    },
-    {
-      "title": "Why silver must wait until next summer to outshine gold: strategist",
-      "link": "https://finance.yahoo.com/markets/commodities/articles/why-silver-must-wait-until-190415131.html?.tsrc=rss",
-      "source": "Yahoo Gold Futures",
-      "category": "gold",
-      "published": "2026-12-12T19:04:15+00:00",
-      "summary": "Investing.com - A sustained rally in silver is unlikely to materialize before next summer, as the white metal must wait for the U.S. dollar and U.S. real interest rates to peak before establishing a decisive bottom, BCA Research said in a note."
-    },
-    {
-      "title": "\u2018I don\u2019t trust U.S. fiat currency\u2019 \u2014 Outgoing Texas comptroller buys $500 million in gold bars as insurance against dollar debasement",
-      "link": "https://finance.yahoo.com/markets/commodities/articles/don-t-trust-u-fiat-190153881.html?.tsrc=rss",
-      "source": "Yahoo Gold Futures",
-      "category": "gold",
-      "published": "2026-12-12T19:01:53+00:00",
-      "summary": "More than 133,000 troy ounces of pure gold arrived via five shipments carrying 334 bars."
-    },
-    {
-      "title": "Bitcoin staking pioneer Babylon sees deposits plunge 92% in 17 days as Kraken exits",
-      "link": "https://www.coindesk.com/business/2026/12/12/bitcoin-staking-pioneer-babylon-sees-deposits-plunge-92-in-17-days-as-kraken-exits",
-      "source": "CoinDesk",
-      "category": "crypto",
-      "published": "2026-12-12T18:55:27+00:00",
-      "summary": "Staked BTC dropped from roughly 41,600 to 5,400 in eight days, with Kraken withdrawing an estimated 33,000 bitcoin before discontinuing service."
-    },
-    {
-      "title": "These investors didn\u2019t blink when their retirement accounts fell 30%",
-      "link": "https://www.marketwatch.com/story/could-you-stomach-a-bitcoin-funded-retirement-right-now-b555c08f?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "category": "stocks",
-      "published": "2026-12-12T18:41:00+00:00",
-      "summary": "Lessons about whether to \u201csell or stay\u201d as prices fall off a cliff."
-    },
-    {
-      "title": "Medicaid work-rule \u2018grace period\u2019 allows millions to keep health insurance for now",
-      "link": "https://www.marketwatch.com/story/medicaid-work-rule-grace-period-allows-millions-to-keep-health-insurance-for-now-bb24b5e4?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "category": "stocks",
-      "published": "2026-12-12T18:28:00+00:00",
-      "summary": "At least 29 states and the District of Columbia will delay work requirements for Medicaid coverage, getting more time to sort through administrative burdens and educate the public about the new rules."
-    },
-    {
-      "title": "'Not crawl under your desk' situation, but Janus Henderson Investors delivers bull market warning as growth scare concerns climb",
-      "link": "https://www.cnbc.com/2026/12/12/bull-market-warning-janus-henderson-reacts-to-fed-hikes-growth-scare.html",
+      "title": "Trump says India-U.S. deal is 'very close' after Modi's Canada, EU trade wins",
+      "link": "https://www.cnbc.com/2026/12/14/trump-g20-tariffs-india-canada-trade.html",
       "source": "CNBC Top News",
       "category": "stocks",
-      "published": "2026-12-12T18:00:01+00:00",
-      "summary": "Janus Henderson Investors' Michael Contopoulos warns a dilemma may be unfolding for the Federal Reserve."
+      "published": "2026-12-14T06:27:40+00:00",
+      "summary": "The trade wins with Canada and the EU have strengthened Modi's position in the run-up to the finalization of a trade deal with the U.S."
     },
     {
-      "title": "I inherited my dad\u2019s Roth IRA five years ago. When did the clock start for me to empty it?",
-      "link": "https://www.marketwatch.com/story/i-inherited-my-dads-roth-ira-five-years-ago-when-did-the-clock-start-for-me-to-empty-it-9147411a?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "category": "stocks",
-      "published": "2026-12-12T17:57:00+00:00",
-      "summary": "There are a few things to watch for when you are the beneficiary of a Roth."
-    },
-    {
-      "title": "A bitcoin miner scoops up $1.1 million in misplaced BTC after apparent transfer error",
-      "link": "https://www.coindesk.com/business/2026/12/12/a-bitcoin-miner-scoops-up-usd1-1-million-in-misplaced-btc-after-apparent-transfer-error",
-      "source": "CoinDesk",
-      "category": "crypto",
-      "published": "2026-12-12T17:43:48+00:00",
-      "summary": "Galaxy Digital's Alex Thorn highlighted the event, which occurred amid growing concerns over cryptographic security threats."
-    },
-    {
-      "title": "DeFi protocol collected $2.68 million in fees as a hack wiped out $9.9 million in its deposits",
-      "link": "https://www.coindesk.com/business/2026/12/12/defi-protocol-collected-usd2-68-million-in-fees-as-a-hack-wiped-out-usd9-9-million-in-its-deposits",
-      "source": "CoinDesk",
-      "category": "crypto",
-      "published": "2026-12-12T17:16:39+00:00",
-      "summary": "The attacker netted $5.19 million while Hylo collected $2.68 million in fees, leaving depositors facing a multimillion-dollar shortfall."
-    },
-    {
-      "title": "Australian crypto app Bamboo freezes withdrawals, leaving $18.5 million of customer funds in limbo",
-      "link": "https://www.coindesk.com/business/2026/12/12/australian-crypto-app-bamboo-freezes-withdrawals-leaving-usd18-5-million-of-customer-funds-in-limbo",
-      "source": "CoinDesk",
-      "category": "crypto",
-      "published": "2026-12-12T16:55:48+00:00",
-      "summary": "Bamboo owned the assets it bought for users, leaving them as unsecured creditors after a service provider went bust."
-    },
-    {
-      "title": "From sports combos to election contracts, here\u2019s where Kalshi\u2019s big block trades happen",
-      "link": "https://www.cnbc.com/2026/12/12/kalshi-block-trades-sports-contracts.html",
-      "source": "CNBC Top News",
-      "category": "stocks",
-      "published": "2026-12-12T16:28:45+00:00",
-      "summary": "CNBC analysis finds a large concentration of Kalshi block trades involved sports contracts as institutions use the platform to hedge event-specific risks."
-    },
-    {
-      "title": "Gold Has No CEO, No Earnings and No Dividend. Here\u2019s Why Retirees Still Buy It",
-      "link": "https://247wallst.com/personal-finance/2026/12/12/gold-has-no-ceo-no-earnings-and-no-dividend-heres-why-retirees-still-buy-it/?.tsrc=rss",
+      "title": "New Murchison Gold And 2 Australian Penny Stocks To Watch",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/murchison-gold-2-australian-penny-061429988.html?.tsrc=rss",
       "source": "Yahoo Gold Futures",
       "category": "gold",
-      "published": "2026-12-12T15:00:51+00:00",
-      "summary": "Gold is down 14% this year while inflation runs hot, yet retirees keep buying a metal that pays nothing. Before you add any to your IRA, three tests decide whether it protects your plan or quietly threatens it."
-    },
-    {
-      "title": "A 'Darwinian market' is coming, and Fed is the reason",
-      "link": "https://www.coindesk.com/opinion/2026/12/12/a-darwinian-market-is-coming-and-fed-is-the-reason",
-      "source": "CoinDesk",
-      "category": "crypto",
-      "published": "2026-12-12T15:00:00+00:00",
-      "summary": "The next cycle will favor blockchains that prove actual real-world utility and bring in real revenue in a market where capital finally has to earn its keep, writes CoinDesk\u2019s Omkar Godbole."
-    },
-    {
-      "title": "Bitcoin rebounds toward $48,000 as it closes in on snapping nine-week slide",
-      "link": "https://www.coindesk.com/markets/2026/12/12/bitcoin-rebounds-toward-usd48-000-as-it-closes-in-on-snapping-nine-week-slide",
-      "source": "CoinDesk",
-      "category": "crypto",
-      "published": "2026-12-12T13:38:00+00:00",
-      "summary": "Derivatives traders drove the recovery, offsetting $197.2 million in net outflows from U.S. spot bitcoin ETFs on Friday."
-    },
-    {
-      "title": "\u2018Tax the rich\u2019: Here\u2019s how many normal Americans fit the definition \u2014 it\u2019s not just billionaires (and may include you)",
-      "link": "https://finance.yahoo.com/economy/policy/articles/tax-rich-many-normal-americans-133000248.html?.tsrc=rss",
-      "source": "Yahoo Gold Futures",
-      "category": "gold",
-      "published": "2026-12-12T13:30:00+00:00",
-      "summary": "Slogan, rallying cry and condemnation, but are normal Americans secretly at risk?"
+      "published": "2026-12-14T06:14:29+00:00",
+      "summary": "Australian penny stocks with strong balance sheets are getting fresh attention as ASIC moves to tighten rules on private credit funds. More scrutiny on complex debt products can push some investors back toward simpler, listed opportunities with clear accounts and limited dilution"
     },
     {
       "title": "Here\u2019s what happened in crypto today",
       "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "Cointelegraph",
       "category": "crypto",
-      "published": "2026-12-12T13:19:00+00:00",
+      "published": "2026-12-14T05:54:37+00:00",
       "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation."
     },
     {
-      "title": "Amazon\u2019s Fauna wants to build \u2018robots for everyone.\u2019 Its humanoids still have a way to go",
-      "link": "https://www.cnbc.com/2026/12/12/amazons-fauna-is-building-robots-for-everyone-its-still-early.html",
-      "source": "CNBC Top News",
-      "category": "stocks",
-      "published": "2026-12-12T13:00:01+00:00",
-      "summary": "Fauna Robotics CEO Rob Cochran said the company's \"north star\" is to have a robot in every home."
+      "title": "Bitcoin's 'SHRINCS' quantum plan could actually shrink wallet security, one crypto CEO warns",
+      "link": "https://www.coindesk.com/tech/2026/12/14/bitcoin-s-shrincs-quantum-plan-could-actually-shrink-wallet-security-one-crypto-ceo-warns",
+      "source": "CoinDesk",
+      "category": "crypto",
+      "published": "2026-12-14T05:16:13+00:00",
+      "summary": "BitGo CEO Mike Belshe warns that SHRINCS, a leading post-quantum proposal, could weaken Bitcoin by making wallet security depend on flawlessly tracking every one-time key."
     },
     {
-      "title": "What happens to your Social Security if you retire at 55 in 2027? Don\u2019t get caught off guard \u2014 do this now",
-      "link": "https://finance.yahoo.com/small-business/articles/happens-social-security-retire-55-124500366.html?.tsrc=rss",
+      "title": "Gold slips as stronger dollar, hawkish Fed outlook weigh",
+      "link": "https://finance.yahoo.com/markets/commodities/articles/gold-slips-stronger-dollar-hawkish-043026615.html?.tsrc=rss",
       "source": "Yahoo Gold Futures",
       "category": "gold",
-      "published": "2026-12-12T12:45:00+00:00",
-      "summary": "Leaving your career early could impact your Social Security benefit. A few easy fixes can help you keep your retirement plan on track."
+      "published": "2026-12-14T04:30:26+00:00",
+      "summary": "Investing.com-- Gold prices edged lower in Asian trading Monday after recording a weekly decline, pressured by a firmer U.S. dollar and expectations that the Federal Reserve could maintain a hawkish policy stance."
     },
     {
-      "title": "Coinbase chief Armstrong says crypto will become preferred currency of AI",
-      "link": "https://cointelegraph.com/news/coinbase-chief-armstrong-says-crypto-will-be-preferred-currency-of-ai?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "category": "crypto",
-      "published": "2026-12-12T12:02:00+00:00",
-      "summary": "Crypto comes with mathematical proofs and guarantees that fiat currencies can\u2019t provide, he said."
-    },
-    {
-      "title": "Why the largest used car auction in the U.S. isn't worried about Carvana",
-      "link": "https://www.cnbc.com/2026/12/12/manheim-used-car-auctions-carvana.html",
+      "title": "'Finish it all up': Trump says U.S. could go on the 'offensive' against Iran",
+      "link": "https://www.cnbc.com/2026/12/14/trump-iran-war-hormuz-oil-.html",
       "source": "CNBC Top News",
       "category": "stocks",
-      "published": "2026-12-12T12:00:01+00:00",
-      "summary": "Nearly 12 million used cars will flow through auctions in 2026. The industry's biggest player, Manheim, is investing to fend off rivals."
+      "published": "2026-12-14T04:25:20+00:00",
+      "summary": "Trump's remarks put the next phase of the war, now in its tenth month, at the center of a fight over the annual U.S. defense bill."
+    },
+    {
+      "title": "Microsoft president warns lack of public trust could hold back AI innovation",
+      "link": "https://www.cnbc.com/2026/12/14/microsoft-ai-safety-public-trust.html",
+      "source": "CNBC Top News",
+      "category": "stocks",
+      "published": "2026-12-14T03:39:23+00:00",
+      "summary": "Microsoft's Brad Smith urged Congress to move faster on AI safeguards, warning that safety risks could undermine public trust and hold back innovation."
+    },
+    {
+      "title": "India's largest airline cancels hundreds of flights amid global Microsoft outage",
+      "link": "https://www.cnbc.com/2026/12/14/india-indigo-flights-cancelled-microsoft-outage.html",
+      "source": "CNBC Top News",
+      "category": "stocks",
+      "published": "2026-12-14T03:17:35+00:00",
+      "summary": "India's largest airline IndiGo has canceled hundreds of flights amid a global Microsoft service outage that disrupted its flight operations."
+    },
+    {
+      "title": "Boeing unveils order for up to 20 jets on the eve of U.S.-Vietnam trade pact",
+      "link": "https://www.cnbc.com/2026/12/14/boeing-777x-jet-order-us-vietnam.html",
+      "source": "CNBC Top News",
+      "category": "stocks",
+      "published": "2026-12-14T03:13:05+00:00",
+      "summary": "Sun PhuQuoc Airways ordered up to 20 Boeing 777-9 jets ahead of the expected signing of a U.S.-Vietnam trade agreement."
+    },
+    {
+      "title": "South Korea gold heads for steepest annual fall since 2014",
+      "link": "http://www.intellinews.com/south-korea-gold-heads-for-steepest-annual-fall-since-2014/?.tsrc=rss",
+      "source": "Yahoo Gold Futures",
+      "category": "gold",
+      "published": "2026-12-14T03:06:14+00:00",
+      "summary": "On the Korea Exchange, a gram of gold closed at KRW156,960 ($118) on December 11, about 24% lower than where it finished 2025, which leaves South Korean gold heading for its steepest annual fall since the metal started trading on the exchange in March 2014, according to a Decembe"
+    },
+    {
+      "title": "Bitcoin holders moved $30B out of quantum-vulnerable addresses in a week",
+      "link": "https://cointelegraph.com/news/bitcoin-holders-moved-30b-out-of-quantum-vulnerable-addresses-in-a-week?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "category": "crypto",
+      "published": "2026-12-14T02:25:13+00:00",
+      "summary": "Nearly $1 billion of the Bitcoin moved came from addresses that had been dormant for more than a decade, according to Chainalysis."
+    },
+    {
+      "title": "Bitcoin snaps 9-week losing streak with nearly 3% gain",
+      "link": "https://cointelegraph.com/markets/bitcoin-snaps-9-week-losing-streak-with-nearly-3-gain?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "category": "crypto",
+      "published": "2026-12-14T00:02:43+00:00",
+      "summary": "The only other time Bitcoin recorded nine consecutive weeks of losses was in 2022, when it went on to shed another 40% in less than two weeks."
+    },
+    {
+      "title": "Vitalik \u2018not selling,\u2019 OG Bitcoin devs back urgent fork and P-521: Hodler\u2019s Digest",
+      "link": "https://cointelegraph.com/magazine/vitalik-not-selling-og-bitcoin-devs-back-urgent-fork-and-p-521-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "category": "crypto",
+      "published": "2026-12-13T23:16:27+00:00",
+      "summary": "Vitalik Buterin is willing to risk his net worth on Ethereum vanquishing the AI threat, while two of Bitcoin\u2019s most important contributors stressed the need for speed and P-521."
+    },
+    {
+      "title": "South Korea\u2019s president tells CNBC now may be the \u2018cheapest time\u2019 to buy the country\u2019s stocks",
+      "link": "https://www.cnbc.com/2026/12/13/south-korea-president-stocks-cheap.html",
+      "source": "CNBC Top News",
+      "category": "stocks",
+      "published": "2026-12-13T23:00:01+00:00",
+      "summary": "In an exclusive interview with CNBC\u2019s Lisa Kim, South Korean President Lee Jae Myung discusses the stock market and efforts to address the \u201cKorea discount.\u201d"
+    },
+    {
+      "title": "Kalshi asks SCOTUS not to step in yet: State of Crypto",
+      "link": "https://www.coindesk.com/policy/2026/12/13/kalshi-asks-scotus-not-to-step-in-yet-state-of-crypto",
+      "source": "CoinDesk",
+      "category": "crypto",
+      "published": "2026-12-13T19:30:00+00:00",
+      "summary": "The prediction market provider said new CFTC rules should send some of the legal cases it's involved in back to appellate courts, though multiple states have now asked the Supreme Court to step in."
+    },
+    {
+      "title": "He Follows Texas Into Gold Bars With His $400,000 IRA. Texas Keeps Its Bars in a Vault, and His Home Safe Makes Every Dollar Taxable",
+      "link": "https://247wallst.com/personal-finance/2026/12/13/he-follows-texas-into-gold-bars-with-his-400000-ira-texas-keeps-its-bars-in-a-vault-and-his-home-safe-makes-every-dollar-taxable/?.tsrc=rss",
+      "source": "Yahoo Gold Futures",
+      "category": "gold",
+      "published": "2026-12-13T18:28:14+00:00",
+      "summary": "Texas just bought $500 million in gold bars, and plenty of retirees want to copy the move with their IRAs. One storage decision can turn that purchase into a surprise tax event, and a Medicare bill follows two years later."
+    },
+    {
+      "title": "\u2018I work full time\u2019: I have a $4,000-a-month income and $146,000 in debt. At 69, how do I dig myself out of this hole?",
+      "link": "https://www.marketwatch.com/story/i-work-full-time-im-69-have-a-4-000-a-month-income-and-146-000-in-debt-how-do-i-recover-5d2af4ac?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "category": "stocks",
+      "published": "2026-12-13T18:15:00+00:00",
+      "summary": "\u201cI have $164,000 in equity in my home and own a piece of land valued at $60,000.\u201d"
+    },
+    {
+      "title": "My wife and I bought a beach house in Orange County 15 years ago. Here\u2019s why I regret it.",
+      "link": "https://www.marketwatch.com/story/my-wife-and-i-bought-a-beach-house-in-orange-county-15-years-ago-heres-why-i-regret-it-71f6c4c1?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "category": "stocks",
+      "published": "2026-12-13T18:00:00+00:00",
+      "summary": "\u201cMy wife loves it and calls it her happy place.\u201d"
+    },
+    {
+      "title": "Blockchain-based bank N3XT bets on full-reserve banking as AI threatens to speed up bank runs",
+      "link": "https://www.coindesk.com/business/2026/12/13/blockchain-based-bank-n3xt-bets-on-full-reserve-banking-as-ai-threatens-to-speed-up-bank-runs",
+      "source": "CoinDesk",
+      "category": "crypto",
+      "published": "2026-12-13T17:56:09+00:00",
+      "summary": "The Wyoming bank backs deposits 1:1 with cash and short-term Treasuries to support around-the-clock payments."
+    },
+    {
+      "title": "Bitcoin\u2019s security scare raises a question for Wall Street\u2019s tokenized stocks",
+      "link": "https://www.coindesk.com/tokenization/2026/12/13/bitcoin-s-security-scare-raises-a-question-for-wall-street-s-tokenized-stocks",
+      "source": "CoinDesk",
+      "category": "crypto",
+      "published": "2026-12-13T17:32:11+00:00",
+      "summary": "Advances in AI and quantum computing rattled crypto prices and raised questions about institutional blockchain adoption. But much of the modern financial system relies on the same tech, and blockchains actually may have an edge."
+    },
+    {
+      "title": "I\u2019m giving my grandkids money when they turn 25 \u2014 and the rest when I die. Is that a good plan?",
+      "link": "https://www.marketwatch.com/story/im-68-and-giving-my-grandkids-money-when-they-turn-25-and-the-rest-when-i-die-heres-why-7b23e4a9?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "category": "stocks",
+      "published": "2026-12-13T17:30:00+00:00",
+      "summary": "\u201cI finally decided on two separate brokerage accounts.\u201d"
+    },
+    {
+      "title": "Ramsey Expert Calls Portable Mortgages the 'Dumbest Mortgage Idea of 2026' -- Find Out Why",
+      "link": "https://moneylion.com/trending/money/ramsey-expert-portable-mortgages-dumbest-idea-2026?.tsrc=rss",
+      "source": "Yahoo Gold Futures",
+      "category": "gold",
+      "published": "2026-12-13T17:00:42+00:00",
+      "summary": "Portable mortgages could let borrowers keep their loans when moving. Here is why one Ramsey expert believes the plan does not add up."
+    },
+    {
+      "title": "I\u2019m 55, inherited an $850,000 IRA and owe $300,000 on my house at 5.5%. Should I pay off my mortgage?",
+      "link": "https://www.marketwatch.com/story/im-55-inherited-an-850-000-ira-and-owe-300-000-on-my-house-at-5-5-should-i-pay-off-my-mortgage-d7673123?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "category": "stocks",
+      "published": "2026-12-13T17:00:00+00:00",
+      "summary": "\u201cThis is a luxury problem, I know, but I don\u2019t want to blow this opportunity.\u201d"
+    },
+    {
+      "title": "\u2018I\u2019m tired of being gouged\u2019: Buying an SUV could break my \u2018rate lock\u2019 and double my $1,700 car insurance. What can I do?",
+      "link": "https://www.marketwatch.com/story/im-tired-of-being-gouged-buying-an-suv-could-break-my-rate-lock-and-double-my-1-700-car-insurance-what-can-i-do-1638e5f8?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "category": "stocks",
+      "published": "2026-12-13T16:25:00+00:00",
+      "summary": "\u201cWe have been under a rate lock with a major car-insurance company for a couple of years.\u201d"
+    },
+    {
+      "title": "What made the Fed change its tune on inflation \u2014 and start talking tough about raising rates",
+      "link": "https://www.marketwatch.com/story/what-made-the-fed-change-its-tune-on-inflation-and-start-talking-tough-about-raising-rates-7e07870b?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "category": "stocks",
+      "published": "2026-12-13T15:56:00+00:00",
+      "summary": "Why are Federal Reserve officials suddenly talking and acting so aggressively after more than a year of stubbornly high U.S. inflation? In two words, spillover effects."
+    },
+    {
+      "title": "Thistle Resources expands gold exploration footprint as drilling delivers near-surface results \u2013 ICYMI",
+      "link": "https://www.proactiveinvestors.com/companies/news/1103442/thistle-resources-expands-gold-exploration-footprint-as-drilling-delivers-near-surface-results-icymi-1103442.html?.tsrc=rss",
+      "source": "Yahoo Gold Futures",
+      "category": "gold",
+      "published": "2026-12-13T15:40:00+00:00",
+      "summary": "Thistle Resources (TSX-V:TRCG, OTC:TRCGF) earlier this week received TSX approval for its acquisition of the Little River Gold Project, expanding its land position alongside the Middle River project as it advances exploration in the Bathurst Mining Camp. Speaking to Proactive, Vi"
+    },
+    {
+      "title": "Rare bitcoin collectibles linked to $30 million in transfers amid quantum debate",
+      "link": "https://www.coindesk.com/tech/2026/12/13/rare-bitcoin-collectibles-linked-to-usd30-million-in-transfers-amid-quantum-debate",
+      "source": "CoinDesk",
+      "category": "crypto",
+      "published": "2026-12-13T15:31:17+00:00",
+      "summary": "Addresses associated with 29 vintage physical bitcoins were spent from on Saturday, including three 100 BTC bars. Developers are debating how to protect sealed coins without forcing collectors to destroy them."
     }
   ]
 }
