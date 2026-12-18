@@ -1,10 +1,10 @@
 {
-  "generated": "2026-12-17T06:25:25+00:00",
+  "generated": "2026-12-18T06:25:02+00:00",
   "window_days": 3,
   "counts": {
     "stocks": 16,
-    "crypto": 6,
-    "gold": 8
+    "crypto": 8,
+    "gold": 6
   },
   "sources": [
     {
@@ -29,7 +29,7 @@
       "name": "CNBC Earnings",
       "category": "stocks",
       "status": "ok",
-      "items": 3
+      "items": 5
     },
     {
       "name": "CoinDesk",
@@ -53,249 +53,249 @@
       "name": "Yahoo GLD",
       "category": "gold",
       "status": "ok",
-      "items": 6
+      "items": 7
     }
   ],
   "items": [
     {
-      "title": "Wall Street is growing wary of AI debt. Here\u2019s what it will still finance",
-      "link": "https://www.cnbc.com/2026/12/17/ai-data-center-debt-financing-banks.html",
+      "title": "Why South Korea\u2019s central bank is staring at a potential strike for the first time in 76 years",
+      "link": "https://www.cnbc.com/2026/12/18/bok-south-korea-central-bank-strike.html",
       "source": "CNBC Top News",
       "category": "stocks",
-      "published": "2026-12-17T06:00:01+00:00",
-      "summary": "With AI demand showing no signs of slowing, customers are assessing how to ensure data centers get built amid the changing financing environment."
+      "published": "2026-12-18T06:19:28+00:00",
+      "summary": "The threat of a first-ever strike looms over South Korea\u2019s central bank amid opposition to its potential relocation outside Seoul."
+    },
+    {
+      "title": "CD sales are surging \u2014 here's why Gen Z are driving a physical music revival",
+      "link": "https://www.cnbc.com/2026/12/18/cd-sales-us-physical-music-revival.html",
+      "source": "CNBC Top News",
+      "category": "stocks",
+      "published": "2026-12-18T06:00:02+00:00",
+      "summary": "\"Gen Z have a greater mistrust of the streaming services,\" Flashback Records owner Mark Burgess told CNBC regarding the rise of physical music sales."
     },
     {
       "title": "Here\u2019s what happened in crypto today",
       "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "Cointelegraph",
       "category": "crypto",
-      "published": "2026-12-17T06:00:00+00:00",
+      "published": "2026-12-18T06:00:00+00:00",
       "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation."
     },
     {
-      "title": "FuguScalper Surpasses 1,500%* on FXT Social Trading, Names FXT Preferred Broker",
-      "link": "https://finance.yahoo.com/markets/currencies/articles/fuguscalper-surpasses-1-500-fxt-060000407.html?.tsrc=rss",
-      "source": "Yahoo Gold Futures",
-      "category": "gold",
-      "published": "2026-12-17T06:00:00+00:00",
-      "summary": "FuguScalper, the algorithmic gold-scalping strategy developed and overseen by FuguTrader, has chosen FXTRADING.com (FXT) as its preferred broker after achieving a reported verified return exceeding 1,500% on FXT Social Trading."
-    },
-    {
-      "title": "Major privacy coin debuts quantum defenses on its mainnet",
-      "link": "https://www.coindesk.com/tech/2026/12/17/major-privacy-coin-debuts-quantum-defenses-on-its-mainnet-with-a-catch",
+      "title": "Bitcoin developers pitch 'Waystone' to guard against quantum computers",
+      "link": "https://www.coindesk.com/tech/2026/12/18/bitcoin-developers-pitch-waystone-to-guard-against-quantum-computers",
       "source": "CoinDesk",
       "category": "crypto",
-      "published": "2026-12-17T05:19:56+00:00",
-      "summary": "Zcash's Network Upgrade 8 adds quantum-resistant protection to public wallets."
+      "published": "2026-12-18T05:30:56+00:00",
+      "summary": "The draft pairs a stronger elliptic curve with an optional hash-based backup designed to keep future quantum attacks from breaking signatures."
     },
     {
-      "title": "Justin Drake urges Tornado Cash users to exit \u2018over the coming days\u2019",
-      "link": "https://cointelegraph.com/news/justin-drake-urges-tornado-cash-users-to-exit-over-the-coming-days?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "title": "Orezone Gold (TSX:ORE) Stock May Be Undervalued After Casa Berardi Drill Results",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/orezone-gold-tsx-ore-stock-051510578.html?.tsrc=rss",
+      "source": "Yahoo Gold Futures",
+      "category": "gold",
+      "published": "2026-12-18T05:15:10+00:00",
+      "summary": "Orezone Gold has delivered a powerful multi\u2011year share price run, so the immediate question for investors is whether its current valuation is still grounded in what the business earns today. With fresh drilling results, a volatile gold market and a stock that has moved sharply ov"
+    },
+    {
+      "title": "Crypto firms make case for flexibility in Ethereum\u2019s quantum upgrade",
+      "link": "https://cointelegraph.com/news/crypto-firms-make-case-for-flexibility-in-ethereums-quantum-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "Cointelegraph",
       "category": "crypto",
-      "published": "2026-12-17T05:14:29+00:00",
-      "summary": "Drake also revealed that a team of seven Ethereum Foundation experts had discovered a \u201cmuch more devastating attack\u201d on elliptic curve cryptography that it has yet to disclose publicly."
+      "published": "2026-12-18T04:43:46+00:00",
+      "summary": "Crypto firms have warned that Ethereum developers\u2019 choices for supported quantum-resistant signature schemes could have regulatory compliance and cost implications."
     },
     {
-      "title": "Small businesses are betting against their own losses. Here\u2019s how it could pay off",
-      "link": "https://www.cnbc.com/2026/12/17/prediction-market-small-business-hedges-risk-loss.html",
+      "title": "Her Father Kept 40 Gold Coins in a Coffee Can After Buying Them for About $42,000. She Sold Them at 71 for $149,000, and the Gain From His Lifetime Was Never Taxed",
+      "link": "https://247wallst.com/personal-finance/2026/12/17/her-father-kept-40-gold-coins-in-a-coffee-can-after-buying-them-for-about-42000-she-sold-them-at-71-for-149000-and-the-gain-from-his-lifetime-was-never-taxed/?.tsrc=rss",
+      "source": "Yahoo Gold Futures",
+      "category": "gold",
+      "published": "2026-12-18T04:27:00+00:00",
+      "summary": "A father's 40 gold coins grew from about $42,000 to $149,000. Here's how the step-up in basis and the collectibles rate worked when his daughter sold them at 71."
+    },
+    {
+      "title": "Japan raises rates to fresh 31-year high as core inflation surges to highest in a year",
+      "link": "https://www.cnbc.com/2026/12/18/japan-november-inflation-boj-rates.html",
       "source": "CNBC Top News",
       "category": "stocks",
-      "published": "2026-12-17T05:07:40+00:00",
-      "summary": "Small businesses are increasingly using prediction markets to hedge operating risks, but low liquidity, wide spreads and basis risk can limit the upsides."
+      "published": "2026-12-18T03:58:03+00:00",
+      "summary": "Headline inflation climbed to 2.5% from 2.3%, while the so called \"core-core\" inflation metric \u2014 which excludes fresh food and energy \u2014 held steady at 2.2%."
     },
     {
-      "title": "A 44-Year-Old Put $50,000 Into Gold in January 2000, When It Cost $281.50 an Ounce. Now 71, She Has More Than $600,000 and Beat the S&P 500",
-      "link": "https://247wallst.com/personal-finance/2026/12/16/a-44-year-old-put-50000-into-gold-in-january-2000-when-it-cost-281-50-an-ounce-now-71-she-has-more-than-600000-and-beat-the-sp-500/?.tsrc=rss",
-      "source": "Yahoo Gold Futures",
-      "category": "gold",
-      "published": "2026-12-17T04:19:00+00:00",
-      "summary": "Gold's first London fix of 2000 was $281.50 an ounce. $50,000 put in then was worth more than $600,000 at the Dec. 11, 2026 close, ahead of the S&P 500 with dividends."
-    },
-    {
-      "title": "India's SEBI mandates full insurance for gold ETF vaults",
-      "link": "http://www.intellinews.com/indias-sebi-mandates-full-insurance-for-gold-etf-vaults/?.tsrc=rss",
-      "source": "Yahoo Gold Futures",
-      "category": "gold",
-      "published": "2026-12-17T03:51:18+00:00",
-      "summary": "Vault managers in India must now carry full insurance on the physical gold and silver that underpins exchange-traded funds and derivatives, and must pay investors back if any of that metal is lost or damaged, according to a December 16 report in Livemint. The rules come into forc"
-    },
-    {
-      "title": "NewPeak Metals expands Argentine gold-silver portfolio in dilution-free deal",
-      "link": "https://www.proactiveinvestors.com/companies/news/1103721/newpeak-metals-expands-argentine-gold-silver-portfolio-in-dilution-free-deal-1103721.html?.tsrc=rss",
-      "source": "Yahoo Gold Futures",
-      "category": "gold",
-      "published": "2026-12-17T03:44:00+00:00",
-      "summary": "NewPeak Metals Ltd (ASX:NPM, OTC:NPMFF) has struck a binding asset swap agreement to acquire three gold and silver exploration projects covering more than 20,000 hectares in Argentina\u2019s prolific Deseado Massif, without spending cash or issuing shares. The company will exchange it"
-    },
-    {
-      "title": "Beyond the hype: The race to bring robots into everyday life in Asia",
-      "link": "https://www.cnbc.com/2026/12/17/humanoid-robots-ai-china.html",
-      "source": "CNBC Top News",
+      "title": "Nike tests Wall Street\u2019s patience with a turnaround that\u2019s taking years to manifest",
+      "link": "https://www.marketwatch.com/story/nikes-earnings-test-wall-streets-patience-with-a-turnaround-thats-taking-years-to-manifest-3f13347a?mod=mw_rss_topstories",
+      "source": "MarketWatch",
       "category": "stocks",
-      "published": "2026-12-17T03:40:41+00:00",
-      "summary": "Singapore\u2019s Punggol is testing robots for everyday work as Japan and South Korea target a wider rollout and China\u2019s robotics industry faces a shakeout."
+      "published": "2026-12-18T02:46:00+00:00",
+      "summary": "Revenue drops again, with particular weakness in Greater China."
     },
     {
-      "title": "Gold edges higher, but stronger dollar and Fed hike bets limit upside",
-      "link": "https://finance.yahoo.com/markets/commodities/articles/gold-edges-higher-stronger-dollar-022859606.html?.tsrc=rss",
+      "title": "Gold heads for second weekly loss as Fed rate hike bets weigh on bullion",
+      "link": "https://finance.yahoo.com/markets/commodities/articles/gold-prices-hold-gains-dollar-020949289.html?.tsrc=rss",
       "source": "Yahoo Gold Futures",
       "category": "gold",
-      "published": "2026-12-17T02:28:59+00:00",
-      "summary": "Investing.com-- Gold prices edged higher in Asian trading Thursday after falling sharply in the previous session, although a stronger U.S. dollar and growing expectations of further Federal Reserve interest rate hikes limited gains in non-yielding bullion."
+      "published": "2026-12-18T02:09:49+00:00",
+      "summary": "Investing.com -- Gold prices fell on Friday and were heading for a second consecutive weekly decline, as persistent inflation and hawkish signals from Federal Reserve policymakers strengthened expectations of further U.S. interest-rate increases, weighing on bullion despite a sli"
     },
     {
-      "title": "Year in review: Novo Resources gears up for major 2027 drilling push",
-      "link": "https://finance.yahoo.com/video/review-novo-resources-gears-major-020023565.html?.tsrc=rss",
-      "source": "Yahoo Gold Futures",
-      "category": "gold",
-      "published": "2026-12-17T02:00:23+00:00",
-      "summary": "Novo Resources Corp (ASX:NVO, TSX:NVO, OTCQB:NSRPF) executive co-chairman Mike Spreadborough joins Proactive to discuss the company's 2026 exploration highlights, its growing pipeline of Pilbara gold and copper targets and upcoming drilling campaigns in 2027. Novo Resources is po"
-    },
-    {
-      "title": "A 65-Year-Old Retiree Has $250,000 in Gold. Her Fund Charges $1,000 a Year, and Over Gold\u2019s Last 20 Years a Cheaper Fund Would Have Left Her $86,000 More",
-      "link": "https://247wallst.com/personal-finance/2026/12/16/a-65-year-old-retiree-has-250000-in-gold-her-fund-charges-1000-a-year-and-over-golds-last-20-years-a-cheaper-fund-would-have-left-her-86000-more/?.tsrc=rss",
-      "source": "Yahoo Gold Futures",
-      "category": "gold",
-      "published": "2026-12-17T01:41:00+00:00",
-      "summary": "A 65-year-old retiree keeps $250,000 in gold. Over gold's last 20 years, that grew to about $1.39 million in GLD. At GLDM's 0.10% fee, the same gold would have left her about $86,000 more."
-    },
-    {
-      "title": "U.S. and South Korean officials reject claims Washington wanted a piece of Samsung",
-      "link": "https://www.cnbc.com/2026/12/17/samsung-stake-us-korea-denial.html",
-      "source": "CNBC Top News",
+      "title": "Micron's beat-and-raise wasn't enough. What's hitting the stock and how we feel about it",
+      "link": "https://www.cnbc.com/investingclub/2026/12/17/micron-earnings-q1-2027-stock-reaction.html",
+      "source": "CNBC Earnings",
       "category": "stocks",
-      "published": "2026-12-17T01:34:16+00:00",
-      "summary": "U.S. and South Korean officials have denied a Financial Times report that Washington sought a 15% stake in Samsung Electronics before an August 2025 summit."
+      "published": "2026-12-18T01:48:52+00:00",
+      "summary": "Despite the strong numbers, Micron shares lost more than 6% in after-hours trading."
+    },
+    {
+      "title": "Coinbase joins OKX in offering retail perpetual futures in Australia",
+      "link": "https://cointelegraph.com/news/coinbase-joins-okx-in-offering-retail-perpetual-futures-in-australia?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "category": "crypto",
+      "published": "2026-12-18T01:45:14+00:00",
+      "summary": "The launch adds to competition among crypto exchanges racing to become \u201ceverything exchanges\u201d in Australia and globally."
     },
     {
       "title": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
       "link": "https://www.marketwatch.com/story/i-cannot-get-my-head-around-spending-i-retired-at-45-with-5-million-and-no-kids-yet-i-only-splurge-on-business-class-flights-06fc8d3b?mod=mw_rss_topstories",
       "source": "MarketWatch",
       "category": "stocks",
-      "published": "2026-12-17T01:30:00+00:00",
+      "published": "2026-12-18T01:45:00+00:00",
       "summary": "\u201cI cannot get my head around spending.\u201d"
     },
     {
-      "title": "My wife and I bought a beach house in Orange County 15 years ago. Here\u2019s why I regret it.",
-      "link": "https://www.marketwatch.com/story/my-wife-and-i-bought-a-beach-house-in-orange-county-15-years-ago-heres-why-i-regret-it-71f6c4c1?mod=mw_rss_topstories",
+      "title": "Micron\u2019s days of blowout earnings forecasts may be in the past, and its stock is feeling the pressure",
+      "link": "https://www.marketwatch.com/story/microns-days-of-blowout-earnings-forecasts-may-be-in-the-past-and-its-stock-is-feeling-the-pressure-b0bd523f?mod=mw_rss_topstories",
       "source": "MarketWatch",
       "category": "stocks",
-      "published": "2026-12-17T01:16:00+00:00",
-      "summary": "\u201cMy wife loves it and calls it her happy place.\u201d"
+      "published": "2026-12-18T01:07:00+00:00",
+      "summary": "Micron\u2019s outlook topped expectations by a narrow margin on Thursday, and this chart shows how the element of surprise has faded for the memory-chip-giant."
+    },
+    {
+      "title": "Block agrees to $964M penalty over Cash App anti-money laundering failures",
+      "link": "https://cointelegraph.com/news/block-agrees-to-964m-penalty-over-cash-app-anti-money-laundering-failures?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "category": "crypto",
+      "published": "2026-12-18T00:18:02+00:00",
+      "summary": "Prosecutors said Block failed to adequately address the money laundering risks associated with Bitcoin transactions despite knowing criminals were exploiting the platform."
     },
     {
       "title": "My son will receive a $300,000 settlement from a lawsuit. How do we protect it from the IRS?",
       "link": "https://www.marketwatch.com/story/we-want-to-avoid-any-costly-mistakes-my-son-will-receive-300-000-from-a-lawsuit-how-can-he-minimize-his-taxes-13852aef?mod=mw_rss_topstories",
       "source": "MarketWatch",
       "category": "stocks",
-      "published": "2026-12-17T01:15:00+00:00",
+      "published": "2026-12-18T00:00:00+00:00",
       "summary": "\u201cHe currently rents and has $30,000 in debt, which isn\u2019t unusual for someone his age.\u201d"
     },
     {
-      "title": "Inside India newsletter: Trump wants a Boeing boom in India. Its airlines may not be ready",
-      "link": "https://www.cnbc.com/2026/12/17/trump-boeing-airbus-india-aviation-.html",
-      "source": "CNBC Top News",
-      "category": "stocks",
-      "published": "2026-12-17T01:14:18+00:00",
-      "summary": "India is one of the world's most attractive aviation growth markets, yet one of the most challenging in which to generate sustainable profitability."
-    },
-    {
-      "title": "Senate passes bill banning Chinese automakers in U.S. through at least 2042",
-      "link": "https://www.cnbc.com/2026/12/16/connected-vehicle-security-act-china-cars.html",
-      "source": "CNBC Top News",
-      "category": "stocks",
-      "published": "2026-12-17T00:52:38+00:00",
-      "summary": "The Senate passed a bill restricting connected vehicles and technology tied to China and other foreign adversaries."
-    },
-    {
-      "title": "SEC staff says certain DeFi lending activities don\u2019t require registration",
-      "link": "https://cointelegraph.com/news/sec-staff-says-certain-defi-lending-activities-dont-require-registration?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "category": "crypto",
-      "published": "2026-12-17T00:44:15+00:00",
-      "summary": "Decentralized lending protocols hold nearly $37 billion in total value locked, with Aave and Morpho accounting for more than half of the market."
-    },
-    {
-      "title": "On Aug. 15, 1971, Gold\u2019s Official Price Was $35 an Ounce. A 22-Year-Old Ray Dalio Was on the Stock Exchange Floor the Next Morning. Gold Has Since Risen More Than 100 Times",
-      "link": "https://247wallst.com/personal-finance/2026/12/16/on-aug-15-1971-golds-official-price-was-35-an-ounce-a-22-year-old-ray-dalio-was-on-the-stock-exchange-floor-the-next-morning-gold-has-since-risen-more-than-100-times/?.tsrc=rss",
+      "title": "Waraba Gold Files Technical Reports and Provides Corporate Update",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/waraba-gold-files-technical-reports-233900044.html?.tsrc=rss",
       "source": "Yahoo Gold Futures",
       "category": "gold",
-      "published": "2026-12-17T00:08:00+00:00",
-      "summary": "On Aug. 15, 1971, the dollar's link to gold ended at $35 an ounce. Spot gold was $3,730 on Dec. 11, 2026, about 107 times that price, and $10,000 of gold bought in 1971 was worth about $1.07 million."
+      "published": "2026-12-17T23:39:00+00:00",
+      "summary": "Vancouver, British Columbia--(Newsfile Corp. - December 17, 2026) - Waraba Gold Limited (CSE: WBGD) (OTC Pink: WARAF) (FSE: ZE00) (the \"Company\" or \"Waraba\"), is pleased to announce that it has filed on SEDAR+ two technical reports prepared in accordance with National Instrument "
     },
     {
-      "title": "Europe\u2019s major central banks poised to follow the Fed with year-end rate hikes",
-      "link": "https://www.cnbc.com/2026/12/16/bank-of-england-ecb-interest-rate-decisions-december-2026.html",
+      "title": "In 2016, Billionaire Stanley Druckenmiller Said Gold Was His Largest Currency Bet. $100,000 in Gold Then Nearly Tripled and Held Up in the 2020 and 2022 Selloffs",
+      "link": "https://247wallst.com/personal-finance/2026/12/17/in-2016-billionaire-stanley-druckenmiller-said-gold-was-his-largest-currency-bet-100000-in-gold-then-nearly-tripled-and-held-up-in-the-2020-and-2022-selloffs/?.tsrc=rss",
+      "source": "Yahoo Gold Futures",
+      "category": "gold",
+      "published": "2026-12-17T23:38:00+00:00",
+      "summary": "Stanley Druckenmiller called gold a currency and his largest currency allocation in May 2016. $100,000 in gold that day held about $274,400 at the Dec. 14, 2026 close, well ahead of inflation and bonds."
+    },
+    {
+      "title": "Micron beats on earnings as revenue more than quadruples. Stock still drops",
+      "link": "https://www.cnbc.com/2026/12/17/micron-mu-q1-earnings-report-2027.html",
       "source": "CNBC Top News",
       "category": "stocks",
-      "published": "2026-12-17T00:01:01+00:00",
-      "summary": "Markets expect quarter-point hikes from the Bank of England and ECB on Thursday, taking their key rates to 4.25% and 2.75%, respectively."
+      "published": "2026-12-17T23:21:06+00:00",
+      "summary": "Micron is in the midst of a growth surge due to AI demand and price hikes for memory."
     },
     {
-      "title": "Robinhood joins crypto firms seeking US national bank charters",
-      "link": "https://cointelegraph.com/news/robinhood-joins-crypto-firms-seeking-us-national-bank-charters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "category": "crypto",
-      "published": "2026-12-16T23:54:23+00:00",
-      "summary": "Robinhood follows crypto exchange OKX and payments firm MoonPay in seeking a national trust bank charter in recent weeks."
-    },
-    {
-      "title": "\u2018We were basically flying blind\u2019 \u2014 Schwab customers bristle as popular Thinkorswim desktop platform hit with outage",
-      "link": "https://www.marketwatch.com/story/we-were-basically-flying-blind-schwab-customers-bristle-as-popular-thinkorswim-desktop-platform-hit-with-outage-ee7b726a?mod=mw_rss_topstories",
+      "title": "\u2018My wife thinks I\u2019d be foolish to give him money\u2019: My brother needs $2,000 to buy his kids Christmas gifts. Do I say yes?",
+      "link": "https://www.marketwatch.com/story/i-can-afford-it-my-brother-asked-me-for-2-000-to-buy-his-children-christmas-gifts-do-i-say-yes-1b8d78e5?mod=mw_rss_topstories",
       "source": "MarketWatch",
       "category": "stocks",
-      "published": "2026-12-16T23:27:00+00:00",
-      "summary": "Options traders who favor the platform said the outage made it difficult to manage their positions"
+      "published": "2026-12-17T23:18:00+00:00",
+      "summary": "\u201cHe\u2019s promised to pay me back in full by the end of March.\u201d"
     },
     {
-      "title": "Gov. Abbott looks to cement his legacy with TSMC\u2019s $22 billion Texas buildout plan",
-      "link": "https://www.cnbc.com/2026/12/16/abbott-cements-legacy-with-tsmcs-22-billion-texas-expansion-plan.html",
+      "title": "FDA approves Novo's next-generation obesity injection, Glemway",
+      "link": "https://www.cnbc.com/2026/12/17/fda-approves-novos-next-generation-obesity-injection-glemway.html",
       "source": "CNBC Top News",
       "category": "stocks",
-      "published": "2026-12-16T23:18:14+00:00",
-      "summary": "TSMC confirmed on Wednesday that it plans to spend $22.6 billion to expand in Texas."
+      "published": "2026-12-17T23:15:12+00:00",
+      "summary": "It's the first approval of a product that combines GLP-1 \u2013 the active ingredient in Novo's Wegovy \u2013 with another compound that targets the amylin pathway."
     },
     {
-      "title": "Salesforce\u2019s stock could trail its rivals as AI worries turn into financial reality, analyst warns",
-      "link": "https://www.marketwatch.com/story/salesforces-stock-could-trail-its-rivals-as-ai-worries-turn-into-financial-reality-analyst-warns-f7a1cb55?mod=mw_rss_topstories",
+      "title": "Chip stocks just entered a new bull market. Here\u2019s what history says could happen next.",
+      "link": "https://www.marketwatch.com/story/chip-stocks-just-entered-a-new-bull-market-heres-what-history-says-could-happen-next-b4544248?mod=mw_rss_topstories",
       "source": "MarketWatch",
       "category": "stocks",
-      "published": "2026-12-16T22:48:00+00:00",
-      "summary": "An analyst worries that IT teams could shift budget dollars away from Salesforce as they look to fund AI investments and meet growing cybersecurity needs."
+      "published": "2026-12-17T23:11:00+00:00",
+      "summary": "A major semiconductor index has seen muted performance, on average, in the weeks and months after exiting a bear market, while averaging more notable gains within a year."
     },
     {
-      "title": "Nvidia\u2019s stock edges higher, but the company\u2019s challenges are mounting",
-      "link": "https://www.marketwatch.com/story/nvidias-stock-rallies-but-the-companys-challenges-are-mounting-872c87f7?mod=mw_rss_topstories",
+      "title": "Move over, Wegovy. Americans will have a new weight-loss shot to choose from.",
+      "link": "https://www.marketwatch.com/story/move-over-wegovy-americans-will-have-a-new-weight-loss-shot-to-choose-from-c2146931?mod=mw_rss_topstories",
       "source": "MarketWatch",
       "category": "stocks",
-      "published": "2026-12-16T22:46:00+00:00",
-      "summary": "Reports of a new investigation by the New York attorney general and of additional extramarital relationships involving Jensen Huang add to an \u201calready heavy\u201d backdrop for Nvidia investors."
+      "published": "2026-12-17T23:07:00+00:00",
+      "summary": "Glemway, Novo\u2019s newest weight-loss drug, targets GLP-1 as well as another peptide called amylin."
     },
     {
-      "title": "Micron\u2019s earnings report is expected to show major growth \u2014 but Wall Street is jittery",
-      "link": "https://www.marketwatch.com/story/microns-earnings-report-is-expected-to-show-major-growth-but-wall-street-is-jittery-beea1707?mod=mw_rss_topstories",
+      "title": "For the first time since the 1930s, more people left the U.S. than moved here. Here\u2019s what it means for Social Security.",
+      "link": "https://www.marketwatch.com/story/census-data-flashes-a-warning-for-social-security-and-healthcare-ac8d193e?mod=mw_rss_topstories",
       "source": "MarketWatch",
       "category": "stocks",
-      "published": "2026-12-16T21:54:00+00:00",
-      "summary": "Micron investors will be looking past this quarter for signs of durability extending beyond the near term."
+      "published": "2026-12-17T22:51:00+00:00",
+      "summary": "Census data flash a warning sign for an aging America"
     },
     {
-      "title": "Bitcoin mining could make a comeback as AI economics shift: Schwab strategist",
-      "link": "https://cointelegraph.com/interview/bitcoin-mining-comeback-ai-economics-shift-schwab-strategist?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "title": "iFOREX Launches Gold Market Experience as \"Gold Price\" Searches Almost Double Since 2024",
+      "link": "https://finance.yahoo.com/markets/commodities/articles/iforex-launches-gold-market-experience-221800543.html?.tsrc=rss",
+      "source": "Yahoo Gold Futures",
+      "category": "gold",
+      "published": "2026-12-17T22:18:00+00:00",
+      "summary": "iFOREX Launches Gold Market Experience as \"Gold Price\" Searches Almost Double Since 2024 iFOREX Launches Gold Market Experience as \"Gold Price\" Searches Almost Double Since 2024 London, England, Dec. 17, 2026 (GLOBE NEWSWIRE) -- New integrated page brings price charts, trader sen"
+    },
+    {
+      "title": "Nike misses earnings and revenue estimates as sales drop in all key markets",
+      "link": "https://www.cnbc.com/2026/12/17/nike-nke-q2-2027-earnings.html",
+      "source": "CNBC Earnings",
+      "category": "stocks",
+      "published": "2026-12-17T22:15:31+00:00",
+      "summary": "Nike's second-quarter earnings and revenue misses come as the company carries out a turnaround under CEO Elliott Hill."
+    },
+    {
+      "title": "North Korean hackers\u2019 record $8B haul, AI IPOs could hit crypto: Asia Express",
+      "link": "https://cointelegraph.com/magazine/north-korean-hackers-record-8b-haul-ai-ipos-could-hit-crypto-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "Cointelegraph",
       "category": "crypto",
-      "published": "2026-12-16T21:44:46+00:00",
-      "summary": "Bitcoin miners have secured about $150 billion in AI-related contracts, but growing competition could reshape the economics of those deals."
+      "published": "2026-12-17T22:02:28+00:00",
+      "summary": "North Korean hackers have stolen almost $8 billion in crypto this year. Bybit CEO says DeepSeek and Open AI\u2019s IPOs could suck investment from crypto over the next six months."
     },
     {
-      "title": "For the first time since 1941, the S&P 500 is on pace to book losses in each of the final four months of a year",
-      "link": "https://www.marketwatch.com/story/for-the-first-time-since-1941-the-s-p-500-is-on-pace-to-book-losses-in-each-of-the-final-four-months-of-a-year-55e93c38?mod=mw_rss_topstories",
-      "source": "MarketWatch",
+      "title": "Cash App builder Block to pay $1 billion to settle Bank Secrecy Act violations",
+      "link": "https://www.coindesk.com/policy/2026/12/17/cash-app-builder-block-to-pay-usd1-billion-to-settle-bank-secrecy-act-violations",
+      "source": "CoinDesk",
+      "category": "crypto",
+      "published": "2026-12-17T21:47:02+00:00",
+      "summary": "Block didn\u2019t maintain an effective anti-money laundering program, the DOJ said."
+    },
+    {
+      "title": "Base forms quantum security group with Coinbase, Ledger and Uniswap",
+      "link": "https://cointelegraph.com/news/base-forms-quantum-security-group-with-coinbase-ledger-and-uniswap?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "category": "crypto",
+      "published": "2026-12-17T21:44:08+00:00",
+      "summary": "The Ethereum layer-2 network is targeting a first-quarter 2027 rollout of quantum-resistant accounts, with 33 founding members coordinating technical upgrades."
+    },
+    {
+      "title": "'That's not nice': Six takeaways from Howard Lutnick going on defense before Senate panel",
+      "link": "https://www.cnbc.com/2026/12/17/howard-lutnick-testimony-congress-nvidia.html",
+      "source": "CNBC Top News",
       "category": "stocks",
-      "published": "2026-12-16T21:41:00+00:00",
-      "summary": "The S&P 500 is down around 5% so far this month"
+      "published": "2026-12-17T21:15:30+00:00",
+      "summary": "Commerce Secretary Howard Lutnick testified before the Senate banking committee on Thursday as part of Congress' investigation into the Nvidia scandal."
     }
   ]
 }
