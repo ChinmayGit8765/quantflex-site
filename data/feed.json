@@ -1,10 +1,10 @@
 {
-  "generated": "2026-12-19T06:22:59+00:00",
+  "generated": "2026-12-20T06:23:58+00:00",
   "window_days": 3,
   "counts": {
-    "stocks": 14,
-    "crypto": 8,
-    "gold": 8
+    "stocks": 16,
+    "crypto": 4,
+    "gold": 10
   },
   "sources": [
     {
@@ -29,7 +29,7 @@
       "name": "CNBC Earnings",
       "category": "stocks",
       "status": "ok",
-      "items": 6
+      "items": 5
     },
     {
       "name": "CoinDesk",
@@ -58,6 +58,206 @@
   ],
   "items": [
     {
+      "title": "Gold And Stocks Steal Bitcoin\u2019s Thunder In A Five-Year Performance Showdown: BTC Back Where It Started",
+      "link": "https://stocktwits.com/news-articles/markets/cryptocurrency/gold-and-stocks-steal-bitcoin-s-thunder-in-a-five-year-performance-showdown-btc-back-where-it-started/cNdBpjoRad9?.tsrc=rss",
+      "source": "Yahoo Gold Futures",
+      "category": "gold",
+      "published": "2026-12-20T05:22:18+00:00",
+      "summary": "Gold has been the best performer of the three over the past five years. Its gain peaked at about 190% in early 2026 and has since narrowed to about 103%."
+    },
+    {
+      "title": "Her Late Husband Paid $23,305 for Five Gold Bars in 2005. The 74-Year-Old Widow Found Them in His Safe Deposit Box Worth $184,527, and the Gain From His Lifetime Will Never Be Taxed",
+      "link": "https://247wallst.com/personal-finance/2026/12/19/her-late-husband-paid-23305-for-five-gold-bars-in-2005-the-74-year-old-widow-found-them-in-his-safe-deposit-box-worth-184527-and-the-gain-from-his-lifetime-will-never-be-taxed/?.tsrc=rss",
+      "source": "Yahoo Gold Futures",
+      "category": "gold",
+      "published": "2026-12-20T04:23:00+00:00",
+      "summary": "Five 10-ounce gold bars bought on Oct. 3, 2005, for about $23,305 were worth about $184,527 as of the Dec. 17 close. Here is what a widow who inherits them can do, and why her cost basis reset the day her husband died."
+    },
+    {
+      "title": "Contango ORE Eyes $120 Million in Mine Cash as It Plans Debt Paydown, Project Studies",
+      "link": "https://www.marketbeat.com/instant-alerts/event-contango-ore-eyes-120-million-in-mine-cash-as-it-plans-debt-paydown-project-studies-2026-12-19/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss",
+      "source": "Yahoo Gold Futures",
+      "category": "gold",
+      "published": "2026-12-20T01:12:09+00:00",
+      "summary": "Contango ORE (NYSEAMERICAN:CTGO) expects cash from its Manh Choh mine to fund development work and debt repayment in 2027, as the company prepares economic studies for its Lucky Shot and Kitsault projects and changes its leadership structure. CEO Rick Van Nieuwenhuyse, who will a"
+    },
+    {
+      "title": "Gold More Than Tripled Since January 2016. $10,000 in Franco-Nevada, a Gold Company That Never Digs a Mine, Grew to About $60,000",
+      "link": "https://247wallst.com/personal-finance/2026/12/19/gold-more-than-tripled-since-january-2016-10000-in-franco-nevada-a-gold-company-that-never-digs-a-mine-grew-to-about-60000/?.tsrc=rss",
+      "source": "Yahoo Gold Futures",
+      "category": "gold",
+      "published": "2026-12-20T00:13:00+00:00",
+      "summary": "Charlie Munger said a $1,000 oil royalty paid him $100,000 a year. Gold has royalty companies too: $10,000 in Franco-Nevada in January 2016 grew to about $60,322 through Dec. 15, 2026, as gold more than tripled."
+    },
+    {
+      "title": "My son will receive a $300,000 settlement from a lawsuit. How do we protect it from the IRS?",
+      "link": "https://www.marketwatch.com/story/we-want-to-avoid-any-costly-mistakes-my-son-will-receive-300-000-from-a-lawsuit-how-can-he-minimize-his-taxes-13852aef?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "category": "stocks",
+      "published": "2026-12-19T23:00:00+00:00",
+      "summary": "\u201cHe currently rents and has $30,000 in debt, which isn\u2019t unusual for someone his age.\u201d"
+    },
+    {
+      "title": "\u2018My wife thinks I\u2019d be foolish to give him money\u2019: My brother needs $2,000 to buy his kids Christmas gifts. Do I say yes?",
+      "link": "https://www.marketwatch.com/story/i-can-afford-it-my-brother-asked-me-for-2-000-to-buy-his-children-christmas-gifts-do-i-say-yes-1b8d78e5?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "category": "stocks",
+      "published": "2026-12-19T22:00:00+00:00",
+      "summary": "\u201cHe\u2019s promised to pay me back in full by the end of March.\u201d"
+    },
+    {
+      "title": "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?",
+      "link": "https://www.marketwatch.com/story/my-brother-is-broke-my-parents-are-selling-him-their-850-000-house-at-a-discount-am-i-selfish-to-object-463404b8?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "category": "stocks",
+      "published": "2026-12-19T22:00:00+00:00",
+      "summary": "\u201cMy father has diabetes, my mother has arthritis, and neither has long-term-care insurance.\u201d"
+    },
+    {
+      "title": "\u2018This keeps me awake at night\u2019: Could rogue AI agents empty my bank account and life savings?",
+      "link": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "category": "stocks",
+      "published": "2026-12-19T21:30:00+00:00",
+      "summary": "\u201cI\u2019m referring to banks and other institutions being cyber attacked.\u201d"
+    },
+    {
+      "title": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
+      "link": "https://www.marketwatch.com/story/i-cannot-get-my-head-around-spending-i-retired-at-45-with-5-million-and-no-kids-yet-i-only-splurge-on-business-class-flights-06fc8d3b?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "category": "stocks",
+      "published": "2026-12-19T20:15:00+00:00",
+      "summary": "\u201cI cannot get my head around spending.\u201d"
+    },
+    {
+      "title": "My late mother promised me her $20,000 jewelry collection 10 years ago. Now my sister wants proof it\u2019s mine.",
+      "link": "https://www.marketwatch.com/story/my-mother-left-me-her-jewelry-10-years-ago-my-sister-now-wants-proof-its-mine-how-can-i-fight-back-b8d83d04?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "category": "stocks",
+      "published": "2026-12-19T20:00:00+00:00",
+      "summary": "\u2018I left the jewelry box at my father\u2019s house for personal reasons\u2019"
+    },
+    {
+      "title": "Why cybersecurity stocks are a \u2018contra-AI trade\u2019 built to win in almost any scenario, according to BofA",
+      "link": "https://www.marketwatch.com/story/why-cybersecurity-stocks-are-a-contra-ai-trade-built-to-win-in-almost-any-scenario-according-to-bofa-3e4ebaee?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "category": "stocks",
+      "published": "2026-12-19T19:31:00+00:00",
+      "summary": "\u201cDemand holds whether AI spending accelerates, flattens or slows, because capable models stay in the hands of attackers,\u201d an analyst says."
+    },
+    {
+      "title": "From market rout to rally: How we navigated Wall Street's wild week in stocks",
+      "link": "https://www.cnbc.com/investingclub/2026/12/19/from-market-rout-to-rally-how-we-navigated-wall-streets-wild-week-in-stocks.html",
+      "source": "CNBC Earnings",
+      "category": "stocks",
+      "published": "2026-12-19T18:19:58+00:00",
+      "summary": "Last week's volatility reinforced the value of maintaining ample cash and having the discipline to deploy it when others are selling."
+    },
+    {
+      "title": "Are Vintage Watches a Real Investment Category or Marketing Hype?",
+      "link": "https://moneylion.com/trending/money/vintage-watches-real-investment-or-marketing-hype?.tsrc=rss",
+      "source": "Yahoo Gold Futures",
+      "category": "gold",
+      "published": "2026-12-19T17:00:40+00:00",
+      "summary": "Vintage watches can command impressive prices, but are they worth investing in? Explore the risks, resale value and potential returns."
+    },
+    {
+      "title": "Great Plains Metals eyes deeper copper-gold potential after drilling success \u2013 ICYMI",
+      "link": "https://www.proactiveinvestors.com/companies/news/1103854/great-plains-metals-eyes-deeper-copper-gold-potential-after-drilling-success-icymi-1103854.html?.tsrc=rss",
+      "source": "Yahoo Gold Futures",
+      "category": "gold",
+      "published": "2026-12-19T16:07:00+00:00",
+      "summary": "Great Plains Metals Corp (TSX-V:GPS) earlier this week provided an update on its stage two drilling program at the Goodrich copper-gold project in New South Wales, Australia, where the company encountered mineralization in all four drill holes. Executive director Aidan Bishop tol"
+    },
+    {
+      "title": "Wired headphones and digital cameras are topping wish lists again. Why the \u2018retro tech\u2019 comeback is just beginning.",
+      "link": "https://www.marketwatch.com/story/wired-headphones-and-digital-cameras-are-topping-wish-lists-again-why-the-retro-tech-comeback-is-just-beginning-5d2bd736?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "category": "stocks",
+      "published": "2026-12-19T15:13:00+00:00",
+      "summary": "78% of Gen Z shoppers want nostalgic, screen-free gifts this holiday. Here\u2019s why we\u2019re returning to retro devices and analog everything."
+    },
+    {
+      "title": "Silver Is Gold\u2019s Wilder Sibling. What That Means for a Retiree Holding Both",
+      "link": "https://247wallst.com/personal-finance/2026/12/19/silver-is-golds-wilder-sibling-what-that-means-for-a-retiree-holding-both/?.tsrc=rss",
+      "source": "Yahoo Gold Futures",
+      "category": "gold",
+      "published": "2026-12-19T15:00:55+00:00",
+      "summary": "Silver and gold both sank this year, but one fell far harder than the other. For retirees holding both metals, a simple stress test reveals whether the riskier one is quietly putting next year's withdrawals in danger."
+    },
+    {
+      "title": "Auditor downgraded pricing flaw 5 months before it cost Hylo depositors $9.9 million",
+      "link": "https://www.coindesk.com/business/2026/12/19/auditor-downgraded-pricing-flaw-5-months-before-it-cost-hylo-depositors-usd9-9-million",
+      "source": "CoinDesk",
+      "category": "crypto",
+      "published": "2026-12-19T15:00:00+00:00",
+      "summary": "An attacker manipulated hyloSOL token backing via direct transfers and exploited stored price discrepancies using flash loans."
+    },
+    {
+      "title": "How a bootleg console-only version of GTA VI got running on PCs, thanks in part to AI",
+      "link": "https://www.cnbc.com/2026/12/19/gta-6-ai-pc-builds.html",
+      "source": "CNBC Top News",
+      "category": "stocks",
+      "published": "2026-12-19T14:59:19+00:00",
+      "summary": "Fans are using AI to get GTA VI running on PCs in the absence of an official release, but analysts expect little impact on future sales on the platform."
+    },
+    {
+      "title": "Congress could take another crack at improving the U.S. retirement savings system via 'Secure 3.0.' Here\u2019s what may be on the table",
+      "link": "https://www.cnbc.com/2026/12/19/secure-3-retirement-congress-2027.html",
+      "source": "CNBC Top News",
+      "category": "stocks",
+      "published": "2026-12-19T14:30:01+00:00",
+      "summary": "Congress could revisit retirement savings in its next session, with proposals on plan access, auto-IRAs, rollovers and emergency savings, among others."
+    },
+    {
+      "title": "Democrats disagree on how urgently to pursue key issues like Medicare for All, CNBC survey finds",
+      "link": "https://www.cnbc.com/2026/12/19/democrats-medicare-for-all-priorities-cnbc-survey.html",
+      "source": "CNBC Top News",
+      "category": "stocks",
+      "published": "2026-12-19T13:00:01+00:00",
+      "summary": "A recent CNBC survey shows policy gaps between voters who identify with the Democratic Socialists of America and other Democrats."
+    },
+    {
+      "title": "Tether says it can put more money behind USDT after risky bitcoin, gold bets revive scrutiny",
+      "link": "https://www.coindesk.com/business/2026/12/19/tether-says-it-can-put-more-money-behind-usdt-after-risky-bitcoin-gold-bets-revive-scrutiny",
+      "source": "CoinDesk",
+      "category": "crypto",
+      "published": "2026-12-19T13:00:00+00:00",
+      "summary": "Experts call for a bigger capital cushion as falling asset prices renew concerns about USDT\u2019s backing. Tether pointed to its separate $20 billion portfolio as a potential source."
+    },
+    {
+      "title": "Bitcoin tops $47,000 after 6% jump as crypto rally wipes out $313 millon in BTC, ETH shorts",
+      "link": "https://www.coindesk.com/markets/2026/12/19/bitcoin-tops-usd47-000-in-6-jump-as-crypto-rally-wipes-out-usd313m-in-btc-eth-shorts",
+      "source": "CoinDesk",
+      "category": "crypto",
+      "published": "2026-12-19T12:39:00+00:00",
+      "summary": "Short covering drove BTC gains while open interest fell 1.74% and in contrast ETH open interest grew 0.71%."
+    },
+    {
+      "title": "Elon Musk sends final warning to Americans before holidays amid chilling China news \u2014 will the US \u20181,000% go bankrupt\u2019?",
+      "link": "https://finance.yahoo.com/economy/articles/elon-musk-sends-final-warning-123000906.html?.tsrc=rss",
+      "source": "Yahoo Gold Futures",
+      "category": "gold",
+      "published": "2026-12-19T12:30:00+00:00",
+      "summary": "\u201cWe need to step up our game in America in many areas.\u201d"
+    },
+    {
+      "title": "'Avengers: Doomsday' puts CEO Josh D'Amaro's 'One Disney' strategy in focus",
+      "link": "https://www.cnbc.com/2026/12/19/avengers-doomsday-disney-plus-josh-damaro.html",
+      "source": "CNBC Top News",
+      "category": "stocks",
+      "published": "2026-12-19T12:00:01+00:00",
+      "summary": "Wall Street analysts say the Disney flywheel and increased engagement will fuel revenue tied to popular franchises, but ultimately content remains the engine."
+    },
+    {
+      "title": "Countries are racing to build small nuclear reactors. They disagree on who should pay",
+      "link": "https://www.cnbc.com/2026/12/19/small-modular-reactor-nuclear-funding-smr-rolls-royce-sge.html",
+      "source": "CNBC Top News",
+      "category": "stocks",
+      "published": "2026-12-19T06:00:01+00:00",
+      "summary": "Nuclear is back in fashion \u2014 and governments are turning to cheaper, quicker small modular reactors."
+    },
+    {
       "title": "U.S. soldier convicted of wire fraud in Polymarket bets case over Maduro raid",
       "link": "https://www.cnbc.com/2026/12/18/polymarket-maduro-raid-gannon-van-dyke-wire-fraud-verdict.html",
       "source": "CNBC Top News",
@@ -68,34 +268,18 @@
     {
       "title": "A 63-Year-Old Retiree Put $90,000 Into Newmont, Agnico Eagle and Royal Gold for Income. Three Years Later Her Gold Stocks Pay $2,259 a Year and Have More Than Doubled",
       "link": "https://247wallst.com/personal-finance/2026/12/18/a-63-year-old-retiree-put-90000-into-newmont-agnico-eagle-and-royal-gold-for-income-three-years-later-her-gold-stocks-pay-2259-a-year-and-have-more-than-doubled/?.tsrc=rss",
-      "source": "Yahoo Gold Futures",
+      "source": "Yahoo GLD",
       "category": "gold",
       "published": "2026-12-19T04:21:00+00:00",
       "summary": "A retiree split $90,000 among three dividend-paying gold stocks at the end of 2023. As of the Dec. 15 close the stake was worth $228,816, and it had paid her $6,064 in cash."
     },
     {
-      "title": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
-      "link": "https://www.marketwatch.com/story/i-cannot-get-my-head-around-spending-i-retired-at-45-with-5-million-and-no-kids-yet-i-only-splurge-on-business-class-flights-06fc8d3b?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "category": "stocks",
-      "published": "2026-12-19T00:15:00+00:00",
-      "summary": "\u201cI cannot get my head around spending.\u201d"
-    },
-    {
       "title": "A 45-Year-Old Had $50,000 and Three Ways to Own Gold in May 2006. Now 65, the Gold Fund Is Worth About $259,700 and Newmont Stock About $149,700",
       "link": "https://247wallst.com/personal-finance/2026/12/18/a-45-year-old-had-50000-and-three-ways-to-own-gold-in-may-2006-now-65-the-gold-fund-is-worth-about-259700-and-newmont-stock-about-149700/?.tsrc=rss",
-      "source": "Yahoo Gold Futures",
+      "source": "Yahoo GLD",
       "category": "gold",
       "published": "2026-12-18T23:47:00+00:00",
       "summary": "Gold itself, the biggest gold miner and a gold miners fund all grew $50,000 over 20 years, with dividends reinvested, and all three beat inflation."
-    },
-    {
-      "title": "\u2018My wife thinks I\u2019d be foolish to give him money\u2019: My brother needs $2,000 to buy his kids Christmas gifts. Do I say yes?",
-      "link": "https://www.marketwatch.com/story/i-can-afford-it-my-brother-asked-me-for-2-000-to-buy-his-children-christmas-gifts-do-i-say-yes-1b8d78e5?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "category": "stocks",
-      "published": "2026-12-18T23:45:00+00:00",
-      "summary": "\u201cHe\u2019s promised to pay me back in full by the end of March.\u201d"
     },
     {
       "title": "Army sergeant who won $400,000 on Polymarket Maduro trade convicted of wire fraud",
@@ -106,196 +290,12 @@
       "summary": "Master Sergeant Gannon Ken Van Dyke was tried on five charges, including theft of \"nonpublic government information\" and commodities fraud."
     },
     {
-      "title": "\u2018This keeps me awake at night\u2019: Could rogue AI agents empty my bank account and life savings?",
-      "link": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "category": "stocks",
-      "published": "2026-12-18T23:32:00+00:00",
-      "summary": "\u201cI\u2019m referring to banks and other institutions being cyber attacked, not me being scammed personally.\u201d"
-    },
-    {
-      "title": "Anthropic is now in rarefied air as stock surge pushes valuation above $2 trillion",
-      "link": "https://www.marketwatch.com/story/anthropic-is-now-in-rarefied-air-as-stock-surge-pushes-valuation-above-2-trillion-1bdc0dda?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "category": "stocks",
-      "published": "2026-12-18T23:12:00+00:00",
-      "summary": "Just seven other U.S. companies have ever cleared that market-cap threshold."
-    },
-    {
-      "title": "Prediction market odds of Lutnick leaving Commerce fall after Senate hearing",
-      "link": "https://www.cnbc.com/2026/12/18/howard-lutnick-kalshi-odds-senate-hearing.html",
-      "source": "CNBC Top News",
-      "category": "stocks",
-      "published": "2026-12-18T22:43:03+00:00",
-      "summary": "Lawmakers questioned Commerce Secretary Howard Lutnick over U.S. chip export controls. President Donald Trump said Lutnick defended himself well."
-    },
-    {
       "title": "Anthropic soars 12% to close above $2 trillion market cap for the first time",
       "link": "https://www.cnbc.com/2026/12/18/anthropic-stock-ipo-market-cap.html",
       "source": "CNBC Top News",
       "category": "stocks",
       "published": "2026-12-18T22:13:40+00:00",
       "summary": "Anthropic carried out a record IPO in November, but trading got off to a rocky start following its Nasdaq debut."
-    },
-    {
-      "title": "Binance restricts KuCoin transactions following EU sanctions",
-      "link": "https://cointelegraph.com/news/binance-restricts-kucoin-transactions-following-eu-sanctions?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "category": "crypto",
-      "published": "2026-12-18T22:05:48+00:00",
-      "summary": "The crypto exchange warned that attempted transactions involving sanctioned entities could trigger compliance reviews and wallet restrictions."
-    },
-    {
-      "title": "Why cybersecurity stocks are a \u2018contra-AI trade\u2019 built to win in almost any scenario, according to BofA",
-      "link": "https://www.marketwatch.com/story/why-cybersecurity-stocks-are-a-contra-ai-trade-built-to-win-in-almost-any-scenario-according-to-bofa-3e4ebaee?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "category": "stocks",
-      "published": "2026-12-18T22:01:00+00:00",
-      "summary": "\u201cDemand holds whether AI spending accelerates, flattens or slows, because capable models stay in the hands of attackers,\u201d an analyst says."
-    },
-    {
-      "title": "Here\u2019s what happened in crypto today",
-      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "category": "crypto",
-      "published": "2026-12-18T21:58:56+00:00",
-      "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation."
-    },
-    {
-      "title": "Arizona Gold & Silver hits high-grade gold as drilling expands \u2013 ICYMI",
-      "link": "https://www.proactiveinvestors.com/companies/news/1103850/arizona-gold-silver-hits-high-grade-gold-as-drilling-expands-icymi-1103850.html?.tsrc=rss",
-      "source": "Yahoo Gold Futures",
-      "category": "gold",
-      "published": "2026-12-18T21:49:00+00:00",
-      "summary": "Arizona Gold & Silver Inc (TSX-V:AZS, OTCQB:AZASF) earlier this week announced high-grade gold drilling results that support its geological interpretation and demonstrate the continuation of mineralisation at depth below the Red Hills area. The company reported an intersection of"
-    },
-    {
-      "title": "How Nvidia\u2019s stock faded from the market\u2019s hottest AI trade to one of its biggest laggards",
-      "link": "https://www.marketwatch.com/story/how-nvidias-stock-faded-from-the-markets-hottest-ai-trade-to-one-of-its-biggest-laggards-120e2d34?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "category": "stocks",
-      "published": "2026-12-18T21:47:00+00:00",
-      "summary": "Nvidia\u2019s stock performance ranks second-to-last in a major chip index for the year."
-    },
-    {
-      "title": "Commerce blacklists Megaspeed Indonesia, dozens more entities after Lutnick Senate hearing",
-      "link": "https://www.cnbc.com/2026/12/18/commerce-megaspeed-indonesia-lutnick-nvidia.html",
-      "source": "CNBC Top News",
-      "category": "stocks",
-      "published": "2026-12-18T21:38:05+00:00",
-      "summary": "The Commerce Department has faced criticism over diversion of advanced Nvidia chips to China."
-    },
-    {
-      "title": "Marijuana stocks slide after judge recommends against rescheduling for recreational weed",
-      "link": "https://www.marketwatch.com/story/marijuana-stocks-plunge-after-judge-recommends-against-rescheduling-for-recreational-weed-4737e6f1?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "category": "stocks",
-      "published": "2026-12-18T21:37:00+00:00",
-      "summary": "One cannabis ETF finished down by 25% on Friday following the DEA judge\u2019s recommendation."
-    },
-    {
-      "title": "Bittensor upgrades to quantum-resistant signatures with emergency \u2018kill switch\u2019",
-      "link": "https://cointelegraph.com/news/bittensor-upgrades-to-quantum-resistant-signatures-with-emergency-kill-switch?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "category": "crypto",
-      "published": "2026-12-18T21:31:21+00:00",
-      "summary": "The decentralized AI network says it has secured its core infrastructure against quantum threats without requiring TAO holders to migrate their wallets."
-    },
-    {
-      "title": "Texas adopts new power grid fees for Bitcoin miners, AI data centers",
-      "link": "https://cointelegraph.com/news/texas-adopts-new-power-grid-fees-bitcoin-miners-ai-data-centers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "category": "crypto",
-      "published": "2026-12-18T21:09:22+00:00",
-      "summary": "The rules could drive up electricity costs for large power users, despite opposition from the Trump family-backed mining company American Bitcoin."
-    },
-    {
-      "title": "Canadian yields rise, set for weekly gains as traders move into stocks from bonds",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/canadian-yields-rise-set-weekly-210240654.html?.tsrc=rss",
-      "source": "Yahoo Gold Futures",
-      "category": "gold",
-      "published": "2026-12-18T21:02:40+00:00",
-      "summary": "Investing.com -- Canadian yields rose on Friday as traders continued to favor stocks over bonds. The move has been driven by a resurgence in the artificial intelligence trade on Wall Street, though a drop in gold prices has kept the advance in check."
-    },
-    {
-      "title": "Canadian Securities Exchange Welcomes Listing of Glenrosa Gold Mining Corp",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/canadian-securities-exchange-welcomes-listing-210000242.html?.tsrc=rss",
-      "source": "Yahoo Gold Futures",
-      "category": "gold",
-      "published": "2026-12-18T21:00:00+00:00",
-      "summary": "Toronto, Ontario--(Newsfile Corp. - December 18, 2026) - The Canadian Securities Exchange (\"CSE\" or \"the Exchange\") today welcomed the listing of Glenrosa Gold Mining Corp. (\"Glenrosa\" or the \"Company\"), following the Vancouver-based Company's recent completion of a business comb"
-    },
-    {
-      "title": "French Parliament passes 2027 budget without stablecoin swap tax",
-      "link": "https://cointelegraph.com/news/france-adopts-2027-budget-stablecoin-tax-crypto-wallet-obligations?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "category": "crypto",
-      "published": "2026-12-18T20:49:01+00:00",
-      "summary": "A separate bill would tax gains on swaps into certain stablecoins and require wallet reporting if self-custodied holdings exceed 50,000 euros."
-    },
-    {
-      "title": "Perella Weinberg\u2019s stock plunge exposes Wall Street\u2019s increasing run-on-the-rainmaker risk",
-      "link": "https://www.marketwatch.com/story/perella-weinbergs-stock-plunge-exposes-wall-streets-increasing-run-on-the-rainmaker-risk-60603b74?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "category": "stocks",
-      "published": "2026-12-18T20:47:00+00:00",
-      "summary": "You\u2019ve heard of a run on a bank. But one of the biggest threats to Wall Street firms in 2026 has been a run on the rainmaker."
-    },
-    {
-      "title": "SEC staff grants relief for Bullish, Equiniti stock tokenization",
-      "link": "https://cointelegraph.com/news/sec-staff-grants-relief-bullish-equiniti-stock-tokenization?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "category": "crypto",
-      "published": "2026-12-18T20:42:03+00:00",
-      "summary": "The decision marks the second instance of regulatory relief involving tokenized securities this week, following a similar move involving asset manager WisdomTree."
-    },
-    {
-      "title": "Dollar Finishes Higher and Gold Slides on Hawkish Fed Comments",
-      "link": "https://www.barchart.com/story/news/9355507/dollar-finishes-higher-and-gold-slides-on-hawkish-fed-comments?.tsrc=rss",
-      "source": "Yahoo Gold Futures",
-      "category": "gold",
-      "published": "2026-12-18T20:33:47+00:00",
-      "summary": "The dollar index (DXY00 ) rose by +0.24% on Friday. The dollar moved higher Friday on hawkish comments from New York Fed President John Williams, who said interest rates will likely need to rise to keep the US economy in balance. The dollar added to its gains Friday after the..."
-    },
-    {
-      "title": "Gold Slides for a Second Week as Global Rate Hikes Bite",
-      "link": "https://finance.yahoo.com/markets/commodities/articles/gold-slides-second-week-global-200340164.html?.tsrc=rss",
-      "source": "Yahoo Gold Futures",
-      "category": "gold",
-      "published": "2026-12-18T20:03:40+00:00",
-      "summary": "Happy Friday, traders. Welcome to our weekly market wrap, where we take a look back at these last five trading days with a focus on the market news, economic data, and headlines that had the most impact on gold prices and other key correlated assets \u2014 and may continue to in the f"
-    },
-    {
-      "title": "BC-Gold-Silver",
-      "link": "https://finance.yahoo.com/markets/commodities/articles/bc-gold-silver-200014122.html?.tsrc=rss",
-      "source": "Yahoo Gold Futures",
-      "category": "gold",
-      "published": "2026-12-18T20:00:14+00:00",
-      "summary": "NEW YORK (AP) \u2014 Futures trading on the NY Merc Friday:Open High Low Settle Chg.'s open int 363,221 up 4,070 SILVER 5,000 troy oz."
-    },
-    {
-      "title": "Microsoft accelerates post-quantum cryptography readiness to 2027 after NSA warning",
-      "link": "https://www.cnbc.com/2026/12/18/microsoft-post-quantum-cryptography.html",
-      "source": "CNBC Top News",
-      "category": "stocks",
-      "published": "2026-12-18T19:58:58+00:00",
-      "summary": "The National Security Agency flagged AI discoveries as it urged vendors to speed up adoption of quantum-hardened encryption systems."
-    },
-    {
-      "title": "Amazon signs deal with rival Zipline to boost drone deliveries",
-      "link": "https://www.cnbc.com/2026/12/18/amazon-signs-deal-with-rival-zipline-to-boost-drone-deliveries.html",
-      "source": "CNBC Top News",
-      "category": "stocks",
-      "published": "2026-12-18T19:25:48+00:00",
-      "summary": "Zipline will shuttle same-day and ultrafast Amazon deliveries in select areas beginning next year."
-    },
-    {
-      "title": "Bullish, Equiniti plan to make traditional stocks convertible into digital shares around the clock",
-      "link": "https://www.coindesk.com/tokenization/2026/12/18/bullish-equiniti-get-sec-no-action-relief-to-bridge-traditional-and-digital-shares",
-      "source": "CoinDesk",
-      "category": "crypto",
-      "published": "2026-12-18T19:09:13+00:00",
-      "summary": "The Digital Share Bridge, slated for early 2027, aims to allow investors to convert traditional shares into blockchain-based digital ones within seconds without changing ownership rights."
     }
   ]
 }
