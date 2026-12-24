@@ -1,10 +1,10 @@
 {
-  "generated": "2026-12-23T06:26:29+00:00",
+  "generated": "2026-12-24T06:25:54+00:00",
   "window_days": 3,
   "counts": {
     "stocks": 14,
-    "crypto": 7,
-    "gold": 9
+    "crypto": 8,
+    "gold": 8
   },
   "sources": [
     {
@@ -53,249 +53,249 @@
       "name": "Yahoo GLD",
       "category": "gold",
       "status": "ok",
-      "items": 8
+      "items": 7
     }
   ],
   "items": [
     {
-      "title": "Ethereum's plan to survive quantum computers favors its biggest ETH stakers",
-      "link": "https://www.coindesk.com/tech/2026/12/23/ethereum-s-plan-to-survive-quantum-computers-favors-its-biggest-eth-stakers",
-      "source": "CoinDesk",
-      "category": "crypto",
-      "published": "2026-12-23T06:02:31+00:00",
-      "summary": "Developers agreed to adopt a proposal that would concentrate the power to finalize transactions among up to 6,144 large validators as Ethereum prepares for quantum-resistant cryptography."
-    },
-    {
-      "title": "Nvidia\u2019s $70 billion investment spree in 2026 deepens AI companies\u2019 reliance on chipmaker",
-      "link": "https://www.cnbc.com/2026/12/23/nvidia-investment-spree-2026.html",
+      "title": "From a KOSPI boom to K-pop AI: How the technology reshaped South Korea in 2026",
+      "link": "https://www.cnbc.com/2026/12/24/south-korea-ai-boom-2026.html",
       "source": "CNBC Top News",
       "category": "stocks",
-      "published": "2026-12-23T06:00:01+00:00",
-      "summary": "The chip giant has been given the nickname the \"central bank of AI.\""
+      "published": "2026-12-24T06:21:09+00:00",
+      "summary": "South Korea\u2019s AI boom reshaped chip workers\u2019 pay, drew students to semiconductor degrees and brought AI into public services and pop culture."
+    },
+    {
+      "title": "Experimental crypto projects are ditching decimals to let miners train AI",
+      "link": "https://www.coindesk.com/markets/2026/12/24/experimental-crypto-projects-are-ditching-decimals-to-let-miners-train-ai",
+      "source": "CoinDesk",
+      "category": "crypto",
+      "published": "2026-12-24T06:12:18+00:00",
+      "summary": "Experimental projects on Bitcointalk, Shbeeb Coin and NeuralBlock, are using pure whole-number math to turn AI training into proof-of-work mining."
+    },
+    {
+      "title": "The controversial Rosebank oil field in Britain highlights a global energy tension",
+      "link": "https://www.cnbc.com/2026/12/24/rosebank-oil-field-uk-approval-north-sea.html",
+      "source": "CNBC Top News",
+      "category": "stocks",
+      "published": "2026-12-24T06:07:43+00:00",
+      "summary": "Rosebank oil field in the North Sea has become a test of how governments balance the economy and climate change."
+    },
+    {
+      "title": "AI is accelerating cyberattacks \u2014 experts warn of even more damage in 2027",
+      "link": "https://www.cnbc.com/2026/12/24/ai-cyberattacks-hackers-defense-2027-outlook.html",
+      "source": "CNBC Top News",
+      "category": "stocks",
+      "published": "2026-12-24T06:00:02+00:00",
+      "summary": "AI helped attackers move faster in 2026. Cybersecurity experts warn of a tougher test in 2027."
     },
     {
       "title": "Here\u2019s what happened in crypto today",
       "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "Cointelegraph",
       "category": "crypto",
-      "published": "2026-12-23T05:57:22+00:00",
+      "published": "2026-12-24T06:00:00+00:00",
       "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation."
     },
     {
-      "title": "Zcash outperformed bitcoin in crypto's latest bounce. That's only half the story.",
-      "link": "https://www.coindesk.com/markets/2026/12/23/zcash-outperformed-bitcoin-in-crypto-s-latest-bounce-that-s-only-half-the-story",
+      "title": "A proposed bitcoin quantum fix could take more than 1% of small balances in fees",
+      "link": "https://www.coindesk.com/tech/2026/12/24/a-proposed-bitcoin-quantum-fix-could-take-more-than-1-of-small-balances-in-fees",
       "source": "CoinDesk",
       "category": "crypto",
-      "published": "2026-12-23T05:21:39+00:00",
-      "summary": "Most major tokens are seeing traders shy away from fresh leverage on this bounce, while Zcash is pulling in new bets that could make its swings much rougher."
+      "published": "2026-12-24T05:59:43+00:00",
+      "summary": "One proposed signing method would cost about $1.40 to spend each separate chunk of bitcoin under the analysis\u2019s assumptions, disproportionately affecting smaller amounts."
     },
     {
-      "title": "Japan\u2019s megabanks are betting billions on India\u2019s credit boom",
-      "link": "https://www.cnbc.com/2026/12/23/japan-bank-india-economy-invest.html",
-      "source": "CNBC Top News",
-      "category": "stocks",
-      "published": "2026-12-23T05:07:39+00:00",
-      "summary": "Japan's banking giants are making billion-dollar bets on India's growth as Western lenders cautiously eye expansion in the market."
+      "title": "SOL Strategies has sold 35% of its Solana tokens since September to keep its lenders paid",
+      "link": "https://www.coindesk.com/markets/2026/12/24/sol-strategies-has-sold-35-of-its-solana-tokens-since-september-to-keep-its-lenders-paid",
+      "source": "CoinDesk",
+      "category": "crypto",
+      "published": "2026-12-24T05:28:15+00:00",
+      "summary": "The Nasdaq-listed Solana treasury firm posted a C$102 million annual loss and said its working capital is not enough on its own. It now holds about 302,000 SOL, down from 464,635 at the end of September, and still owes a DeFi lender about $7.4 million against its tokens."
     },
     {
-      "title": "OpenAI\u2019s \u2018wedding\u2019 report shows the risks of humanizing AI, experts say",
-      "link": "https://www.cnbc.com/2026/12/23/openai-wedding-ai-language-trust.html",
-      "source": "CNBC Top News",
-      "category": "stocks",
-      "published": "2026-12-23T04:45:19+00:00",
-      "summary": "Experts say humanizing AI can shape how much people trust it and obscure who sets its limits, oversees its use and answers when things go wrong."
-    },
-    {
-      "title": "Small Cap Snapshot: Riversgold, Krakatoa and IG6 Advanced Materials",
-      "link": "https://finance.yahoo.com/video/small-cap-snapshot-riversgold-krakatoa-042018768.html?.tsrc=rss",
+      "title": "Boroo Closes Acquisition of Victoria Gold Corp.",
+      "link": "https://finance.yahoo.com/markets/commodities/articles/boroo-closes-acquisition-victoria-gold-044400856.html?.tsrc=rss",
       "source": "Yahoo Gold Futures",
       "category": "gold",
-      "published": "2026-12-23T04:20:18+00:00",
-      "summary": "Here's a look at some of the small-cap companies making news this Wednesday. Riversgold has significantly expanded its footprint near Kalgoorlie, completing the acquisition of the Black Panther tenement adjacent to its Northern Zone gold project. The acquisition increases the pro"
+      "published": "2026-12-24T04:44:00+00:00",
+      "summary": "Boroo Pte. Ltd. (\"Boroo\" or the \"Company\") is pleased to announce that it has completed its previously announced acquisition of Victoria Gold Corp. (\"Victoria\") (the \"Transaction\"). Pursuant to the subscription agreement with PricewaterhouseCoopers Inc., as the Court-appointed re"
     },
     {
-      "title": "His Late Mother Paid About $7,679 for 30 Gold Krugerrands in 2001. Her 61-Year-Old Son Found Them in Her Sewing Box Worth $109,730, and the Gain From Her Lifetime Will Never Be Taxed",
-      "link": "https://247wallst.com/personal-finance/2026/12/22/his-late-mother-paid-about-7679-for-30-gold-krugerrands-in-2001-her-61-year-old-son-found-them-in-her-sewing-box-worth-109730-and-the-gain-from-her-lifetime-will-never-be-taxed/?.tsrc=rss",
-      "source": "Yahoo GLD",
-      "category": "gold",
-      "published": "2026-12-23T04:19:00+00:00",
-      "summary": "Thirty one-ounce Krugerrands bought on April 2, 2001, for about $7,679 were worth about $109,730 as of the Dec. 18 close. Here is what a son who inherits them can do, and why his cost basis reset the day his mother died."
-    },
-    {
-      "title": "Governments take services offline as AI hackers threaten Christmas",
-      "link": "https://cointelegraph.com/news/governments-take-services-offline-as-ai-hackers-threaten-christmas?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "title": "Over 70% of surveyed Korean banks, brokers eye stablecoin deals",
+      "link": "https://cointelegraph.com/news/over-70-of-surveyed-korean-banks-brokers-eye-stablecoin-deals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "Cointelegraph",
       "category": "crypto",
-      "published": "2026-12-23T04:07:23+00:00",
-      "summary": "Authorities in Australia, Switzerland and Japan are restricting access to online services amid concerns that hackers could exploit reduced staffing over the holidays."
+      "published": "2026-12-24T04:27:05+00:00",
+      "summary": "A Bank of Korea survey also found that around 40% of respondents planned to increase their equity investments in crypto exchanges."
     },
     {
-      "title": "Trump says 'no immediate plan' for new military action against Iran",
-      "link": "https://www.cnbc.com/2026/12/23/us-israel-iran-war-trump-eisenkot.html",
-      "source": "CNBC Top News",
-      "category": "stocks",
-      "published": "2026-12-23T03:11:07+00:00",
-      "summary": "Trump spoke after his first meeting with Israeli Prime Minister Gadi Eisenkot, hours after Benjamin Netanyahu urged new strikes on Iran."
-    },
-    {
-      "title": "Gold prices hold near recent lows as oil surge fuels inflation, Fed rate concerns",
-      "link": "https://finance.yahoo.com/markets/commodities/articles/gold-prices-hold-near-recent-024520092.html?.tsrc=rss",
+      "title": "Gold prices mixed as U.S. spending data, Fed rate outlook keep investors cautious",
+      "link": "https://finance.yahoo.com/markets/commodities/articles/gold-prices-mixed-u-spending-040802181.html?.tsrc=rss",
       "source": "Yahoo Gold Futures",
       "category": "gold",
-      "published": "2026-12-23T02:45:20+00:00",
-      "summary": "Investing.com -- Gold prices remained under pressure on Wednesday, with concerns over rising energy costs and further Federal Reserve interest-rate increases weighing on bullion, although some investors have begun viewing the recent price decline as a buying opportunity."
+      "published": "2026-12-24T04:08:02+00:00",
+      "summary": "Investing.com -- Gold prices were mixed late Wednesday, with spot bullion edging higher after earlier losses, as investors assessed stronger U.S. consumer spending and fresh inflation data for clues on the Federal Reserve\u2019s interest-rate trajectory."
     },
     {
-      "title": "Goldco and Money.com Survey: Two-Thirds of Americans 45+ Now Focus on Protecting Retirement Savings, and Gold Is Gaining Interest",
-      "link": "https://finance.yahoo.com/markets/commodities/articles/goldco-money-com-survey-two-015200742.html?.tsrc=rss",
-      "source": "Yahoo Gold Futures",
-      "category": "gold",
-      "published": "2026-12-23T01:52:00+00:00",
-      "summary": "Goldco-sponsored research finds gold is the only asset retirement savers plan to use more in the future than they currently do. Goldco-sponsored research finds gold is the only asset retirement savers plan to use more in the future than they currently do. Goldco-sponsored researc"
-    },
-    {
-      "title": "Is it fair to ask a family member for a loan right before Christmas?",
-      "link": "https://www.marketwatch.com/story/is-it-fair-to-ask-a-family-member-for-a-loan-right-before-christmas-4c069cfd?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "category": "stocks",
-      "published": "2026-12-23T01:00:00+00:00",
-      "summary": "\u201cI participate in a 12-step program and enabling is something we don\u2019t do.\u201d"
-    },
-    {
-      "title": "US lawmakers urge crypto, banks to go post-quantum in \u2018no-fail mission\u2019",
-      "link": "https://cointelegraph.com/news/us-lawmakers-urge-crypto-banks-to-go-post-quantum-in-no-fail-mission?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "title": "Singapore police, Tether recover $3.8M in stolen crypto in 6 hours",
+      "link": "https://cointelegraph.com/news/singapore-police-tether-recover-38m-in-stolen-crypto-in-6-hours?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "Cointelegraph",
       "category": "crypto",
-      "published": "2026-12-23T00:55:18+00:00",
-      "summary": "The bipartisan letter was sent to 48 financial industry organizations, including four crypto groups, amid growing concerns over advances in AI-powered cryptanalysis."
+      "published": "2026-12-24T02:53:07+00:00",
+      "summary": "Tether froze more than $3.7 billion in illicit assets this year."
     },
     {
-      "title": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
-      "link": "https://www.marketwatch.com/story/i-cannot-get-my-head-around-spending-i-retired-at-45-with-5-million-and-no-kids-yet-i-only-splurge-on-business-class-flights-06fc8d3b?mod=mw_rss_topstories",
+      "title": "AI is getting smarter than people, Sam Altman warns \u2014 as he pitches new federal guardrails",
+      "link": "https://www.marketwatch.com/story/ai-is-getting-smarter-than-people-sam-altman-warns-as-he-pitches-new-federal-guardrails-7d327936?mod=mw_rss_topstories",
       "source": "MarketWatch",
       "category": "stocks",
-      "published": "2026-12-23T00:30:00+00:00",
-      "summary": "\u201cI cannot get my head around spending.\u201d"
+      "published": "2026-12-24T02:52:00+00:00",
+      "summary": "As a new Congress prepares to take over, the OpenAI CEO outlined his vision for a federal agency that \u201cwill have to place limits on how smart AI can be relative to people.\u201d"
     },
     {
-      "title": "My friend of 35 years is obsessed with other people\u2019s mortgages and homes. Should I end the friendship?",
-      "link": "https://www.marketwatch.com/story/my-friend-of-35-years-is-obsessed-with-other-peoples-mortgages-and-house-values-is-it-time-to-end-the-friendship-403157cf?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "category": "stocks",
-      "published": "2026-12-23T00:16:00+00:00",
-      "summary": "\u201cWe\u2019re both married, and over the decades we\u2019ve raised children.\u201d"
-    },
-    {
-      "title": "I put $5,000 in a 529 plan for my nephew \u2014 his mother then adopted a $1,000 dog. Do I retaliate?",
-      "link": "https://www.marketwatch.com/story/i-almost-blew-a-gasket-i-put-5-000-in-a-529-for-my-nephew-his-mother-then-adopted-a-1-000-dog-do-i-retaliate-c0cb96fb?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "category": "stocks",
-      "published": "2026-12-23T00:10:00+00:00",
-      "summary": "\u201cIf they can afford a $1,000 dog, they don\u2019t need my help.\u201d"
+      "title": "Evernode to shut down and relaunch after hack, warns against buying EVR",
+      "link": "https://cointelegraph.com/news/evernode-to-shut-down-and-relaunch-after-hack-warns-against-buying-evr?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "category": "crypto",
+      "published": "2026-12-24T01:28:26+00:00",
+      "summary": "Evernode said its smart contracts lack an emergency pause function, forcing them to have to shut the network down."
     },
     {
       "title": "My daughter, 39, earns $115,000, lives rent-free \u2014 and has $30,000 for retirement. Is it too late to catch up?",
       "link": "https://www.marketwatch.com/story/she-has-no-plans-for-marriage-my-daughter-39-earns-115-000-lives-rent-free-but-only-has-30-000-for-retirement-what-should-she-do-923c358a?mod=mw_rss_topstories",
       "source": "MarketWatch",
       "category": "stocks",
-      "published": "2026-12-23T00:01:00+00:00",
+      "published": "2026-12-24T00:45:00+00:00",
       "summary": "\u201cHer employer does not offer any retirement plan.\u201d"
     },
     {
-      "title": "She Bought $100,000 of Agnico Eagle Gold Stock in 2016 at Age 60. Now 70, the Shares Are Worth About $620,900 and Her Dividend Checks Are Five Times Bigger",
-      "link": "https://247wallst.com/personal-finance/2026/12/22/she-bought-100000-of-agnico-eagle-gold-stock-in-2016-at-age-60-now-70-the-shares-are-worth-about-620900-and-her-dividend-checks-are-five-times-bigger/?.tsrc=rss",
-      "source": "Yahoo Gold Futures",
-      "category": "gold",
-      "published": "2026-12-22T23:47:00+00:00",
-      "summary": "At 60, she put $100,000 into gold miner Agnico Eagle on Jan. 4, 2016, and took every dividend as cash. As of the Dec. 18 close her shares were worth about $620,900, and her yearly dividends had grown from about $1,336 to about $6,682."
+      "title": "\u2018I\u2019m no Warren Buffett\u2019: I just sold a property for $2.5 million. How do I replace the $150,000-a-year rental income?",
+      "link": "https://www.marketwatch.com/story/im-no-warren-buffett-i-just-sold-a-property-for-2-5-million-how-do-i-replace-the-150-000-a-year-rental-income-490148c3?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "category": "stocks",
+      "published": "2026-12-24T00:45:00+00:00",
+      "summary": "\u201cI have no other income beyond Social Security, which I started receiving at 62.\u201d"
     },
     {
-      "title": "Why wealthy Asian buyers are spending millions on homes in the Swiss Alps",
-      "link": "https://www.cnbc.com/2026/12/23/swiss-alps-property-asian-buyers.html",
+      "title": "Stake in Golden State Warriors parent company being sold at roughly $11 billion valuation",
+      "link": "https://www.cnbc.com/2026/12/23/stake-in-golden-state-warriors-parent-company-being-sold-for-about-11-billion-valuation.html",
       "source": "CNBC Top News",
       "category": "stocks",
-      "published": "2026-12-22T23:45:21+00:00",
-      "summary": "Switzerland\u2019s stability, low borrowing costs and the appeal of the Swiss franc are drawing wealthy Asian buyers to Andermatt."
+      "published": "2026-12-24T00:27:47+00:00",
+      "summary": "A 7% limited partner stake in the Golden State Group, which owns the NBA's Warriors and the WNBA's Valkyries, is being sold for roughly $700 million."
     },
     {
-      "title": "Crypto exchange Paribu to cover losses after hot wallet theft",
-      "link": "https://cointelegraph.com/news/crypto-exchange-paribu-halts-withdrawals-after-hot-wallet-incident?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "title": "5 unsettling ways AI could change privacy forever",
+      "link": "https://cointelegraph.com/magazine/5-unsettling-ai-privacy-never-be-the-same?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "Cointelegraph",
       "category": "crypto",
-      "published": "2026-12-22T23:02:28+00:00",
-      "summary": "Paribu founder Yasin Oral said customer funds are safe and the majority of its assets are stored in cold wallets."
+      "published": "2026-12-24T00:20:48+00:00",
+      "summary": "Remember when privacy on the internet was using an alias and slapping a sticker on your laptop camera? Those days might be over."
     },
     {
-      "title": "Small Caps Watch: Small caps ease as Riversgold expands gold footprint and Krakatoa advances antimony project",
-      "link": "https://www.proactiveinvestors.com/companies/news/1104004/small-caps-watch-small-caps-ease-as-riversgold-expands-gold-footprint-and-krakatoa-advances-antimony-project-1104004.html?.tsrc=rss",
+      "title": "Robert Kiyosaki Told CNN in February 2009 to Look at \u2018Buying Gold if You Have a Lot of Money.\u2019 $100,000 in Gold the Next Day Grew to About $370,600",
+      "link": "https://247wallst.com/personal-finance/2026/12/23/robert-kiyosaki-told-cnn-in-february-2009-to-look-at-buying-gold-if-you-have-a-lot-of-money-100000-in-gold-the-next-day-grew-to-about-370600/?.tsrc=rss",
       "source": "Yahoo Gold Futures",
       "category": "gold",
-      "published": "2026-12-22T22:53:00+00:00",
-      "summary": "The S&P/ASX Small Ordinaries Index (ASX:XSO) slipped 6 points, or 0.19%, to 3,230.30 on Tuesday, easing after a recent run of gains. Despite the modest decline, the index has added 76.40 points, or 2.42%, over the past five trading sessions. Across the small-cap sector, companies"
+      "published": "2026-12-23T23:41:00+00:00",
+      "summary": "On Feb. 4, 2009, Robert Kiyosaki told CNN to look at buying gold. $100,000 in gold the next day was worth about $370,600 as of the Dec. 18, 2026 close."
     },
     {
-      "title": "Nvidia and other chip stocks slide after the Match Act passes. China\u2019s next move is the big question.",
-      "link": "https://www.marketwatch.com/story/nvidia-and-asml-stock-fall-after-congress-passes-the-match-act-why-beijing-may-hold-its-fire-e17ea024?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "category": "stocks",
-      "published": "2026-12-22T22:45:00+00:00",
-      "summary": "China may wait to see how strictly the rule is implemented by the U.S. and its allies before retaliating, analysts say."
-    },
-    {
-      "title": "Riversgold expands Kalgoorlie gold footprint 15-fold with Black Panther acquisition",
-      "link": "https://www.proactiveinvestors.com/companies/news/1104003/riversgold-expands-kalgoorlie-gold-footprint-15-fold-with-black-panther-acquisition-1104003.html?.tsrc=rss",
+      "title": "Small Caps Watch: ASX small caps extend gains as copper funding and critical minerals drilling feature",
+      "link": "https://www.proactiveinvestors.com/companies/news/1104055/small-caps-watch-asx-small-caps-extend-gains-as-copper-funding-and-critical-minerals-drilling-feature-1104055.html?.tsrc=rss",
       "source": "Yahoo Gold Futures",
       "category": "gold",
-      "published": "2026-12-22T22:43:00+00:00",
-      "summary": "Riversgold Ltd (ASX:RGL, OTC:RVSGF) has significantly expanded its exploration and development footprint at its flagship Kalgoorlie Gold Project in Western Australia, completing the strategic acquisition of the Black Panther Project and unlocking fresh opportunities for resource "
+      "published": "2026-12-23T23:00:00+00:00",
+      "summary": "Australian small caps extended their gains on Wednesday, with the S&P/ASX Small Ordinaries Index (XSO) climbing 21.40 points, or 0.66%, to 3,251.70. The index has gained 79.60 points, or 2.51%, over the past five trading sessions, maintaining positive momentum heading into the Ch"
     },
     {
-      "title": "Trump leaves open whether he\u2019ll sign AI chip export control bill",
-      "link": "https://www.cnbc.com/2026/12/22/trump-ai-chip-export-controls-bill-china-nvidia.html",
+      "title": "Elcora Advanced Materials Corp. (TSX.V: ERA) Provides Update on Proposed Acquisition of Eldorado Gold Mine in South Africa",
+      "link": "https://canadianmarkets.news/elcora-advanced-materials-corp-tsx-v-era-provides-update-on-proposed-acquisition-of-eldorado-gold-mine-in-south-africa/?.tsrc=rss",
+      "source": "Yahoo Gold Futures",
+      "category": "gold",
+      "published": "2026-12-23T22:30:12+00:00",
+      "summary": "HALIFAX, NOVA SCOTIA \u2014 December 23, 2026 \u2014 Leads & Copy \u2014 Elcora Advanced Materials Corp. (TSX.V: ERA.V) provided an update on its proposed acquisition of the Eldorado Gold Mine, located in the Mpumalanga Province of South Africa. The transaction is proceeding with Elmaic Trading"
+    },
+    {
+      "title": "Trump signs farm bill into law, shoring up ag safety net and delaying SNAP cuts",
+      "link": "https://www.cnbc.com/2026/12/23/trump-farm-bill.html",
       "source": "CNBC Top News",
       "category": "stocks",
-      "published": "2026-12-22T22:38:03+00:00",
-      "summary": "Trump said \u201cwe\u2019ll see\u201d when asked whether he would sign bipartisan legislation tightening U.S. export controls on advanced AI chips bound for China."
+      "published": "2026-12-23T22:19:53+00:00",
+      "summary": "Winners in the first farm bill since 2018 include ethanol, U.S. beef producers and SNAP food assistance recipients."
     },
     {
-      "title": "Sailfish Royalty Corp. (TSXV:FISH) Announces Gold Purchase Agreement, Share Issuance, and Special Dividend",
-      "link": "https://canadianmarkets.news/sailfish-royalty-corp-tsxvfish-announces-gold-purchase-agreement-share-issuance-and-special-dividend/?.tsrc=rss",
-      "source": "Yahoo Gold Futures",
-      "category": "gold",
-      "published": "2026-12-22T22:32:25+00:00",
-      "summary": "Tortola, British Virgin Islands \u2014 December 22, 2026 \u2014 Leads & Copy \u2014 Sailfish Royalty Corp. (TSXV: FISH.V) (OTCQB: SROYF) announced today it has entered into a definitive gold purchase agreement with Mako Mining Corp., a non-arm's length party, to purchase refined gold over a 240"
-    },
-    {
-      "title": "Gold, Silver and Royalties: Tracking Three New US Mining Listings of 2026",
-      "link": "https://finance.yahoo.com/markets/commodities/articles/gold-silver-royalties-tracking-three-223004063.html?.tsrc=rss",
-      "source": "Yahoo Gold Futures",
-      "category": "gold",
-      "published": "2026-12-22T22:30:04+00:00",
-      "summary": "Quick Read Three mining companies made their U.S. exchange debuts in 2026, giving investors different ways to gain exposure to precious metals: Versamet Royalties through mine revenue streams, Silver Bow Mining through exploration in Montana and Torex Resources through an..."
-    },
-    {
-      "title": "Bitcoin jumps to $48,000 as Anthropic's Claude has good things to say on cryptography upgrades",
-      "link": "https://www.coindesk.com/markets/2026/12/22/bitcoin-jumps-to-usd48-000-as-anthropic-s-claude-has-good-things-to-say-on-cryptography-upgrades",
-      "source": "CoinDesk",
-      "category": "crypto",
-      "published": "2026-12-22T22:04:29+00:00",
-      "summary": "The notes examine a proposed Bitcoin upgrade and the future of private payments on Zcash, weeks after Anthropic and OpenAI warned that AI had uncovered weaknesses in some of the cryptography protecting the internet."
-    },
-    {
-      "title": "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?",
-      "link": "https://www.marketwatch.com/story/my-brother-is-broke-my-parents-are-selling-him-their-850-000-house-at-a-discount-am-i-selfish-to-object-463404b8?mod=mw_rss_topstories",
+      "title": "As Trump signs farm bill into law, there\u2019s a boost in it for grocery stocks",
+      "link": "https://www.marketwatch.com/story/as-trump-signs-farm-bill-into-law-theres-a-boost-in-it-for-grocery-stocks-f131e2ac?mod=mw_rss_topstories",
       "source": "MarketWatch",
       "category": "stocks",
-      "published": "2026-12-22T21:45:00+00:00",
-      "summary": "\u201cMy father has diabetes, my mother has arthritis, and neither has long-term-care insurance.\u201d"
+      "published": "2026-12-23T22:13:00+00:00",
+      "summary": "A five-year farm bill signed into law by President Donald Trump looks likely to help grocery chains and other food retailers, as it delays a plan to push more of the Supplemental Nutrition Assistance Program\u2019s costs onto states."
     },
     {
-      "title": "SpaceX recovers Starship\u2019s booster and spacecraft for the first time in test flight",
-      "link": "https://www.cnbc.com/2026/12/22/spacex-wraps-starship-test-flight-with-recovery-of-booster-and-rocket.html",
+      "title": "U.S. and China extend trade truce by six months as tensions mount over chip-export bill",
+      "link": "https://www.marketwatch.com/story/rare-earth-stocks-surge-as-china-weighs-banning-critical-mineral-exports-threatening-new-u-s-trade-war-fe6a5c3f?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "category": "stocks",
+      "published": "2026-12-23T22:03:00+00:00",
+      "summary": "China is reportedly threatening to curb its rare-earth sales in the wake of Washington\u2019s move to restrict chip exports."
+    },
+    {
+      "title": "\u2018My wife thinks I\u2019d be foolish to give him money\u2019: My brother needs $2,000 to buy his kids Christmas gifts. Do I say yes?",
+      "link": "https://www.marketwatch.com/story/i-can-afford-it-my-brother-asked-me-for-2-000-to-buy-his-children-christmas-gifts-do-i-say-yes-1b8d78e5?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "category": "stocks",
+      "published": "2026-12-23T22:00:00+00:00",
+      "summary": "\u201cHe\u2019s promised to pay me back in full by the end of March.\u201d"
+    },
+    {
+      "title": "Anthropic\u2019s stock jumps 10% as analysts chart a path to more gains in 2027",
+      "link": "https://www.marketwatch.com/story/anthropics-stock-jumps-10-as-analysts-chart-a-path-to-more-gains-in-2027-5713d15e?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "category": "stocks",
+      "published": "2026-12-23T21:44:00+00:00",
+      "summary": "The artificial-intelligence company has returned to a $2 trillion valuation"
+    },
+    {
+      "title": "Altimeter\u2019s Gerstner got back into buying Nvidia and CoreWeave after stocks got \u2018too cheap to ignore\u2019",
+      "link": "https://www.cnbc.com/2026/12/23/nvidia-and-coreweave-too-cheap-to-ignore-says-altimeters-gerstner.html",
       "source": "CNBC Top News",
       "category": "stocks",
-      "published": "2026-12-22T21:20:44+00:00",
-      "summary": "SpaceX concluded its latest test flight by successfully catching the upper stage of the Starship rocket after previously catching the booster."
+      "published": "2026-12-23T21:37:12+00:00",
+      "summary": "After pulling down his firm's exposure to the AI buildout in May, Brad Gerstner said the steep selloff in Nvidia and CoreWeave made the stocks cheap."
+    },
+    {
+      "title": "Majestic Gold Corp. (TSXV: MJS) and Lion One Metals Limited Finalize Strategic Partnership for Tuvatu Gold Project",
+      "link": "https://canadianmarkets.news/majestic-gold-corp-tsxv-mjs-and-lion-one-metals-limited-finalize-strategic-partnership-for-tuvatu-gold-project/?.tsrc=rss",
+      "source": "Yahoo Gold Futures",
+      "category": "gold",
+      "published": "2026-12-23T21:30:10+00:00",
+      "summary": "Vancouver, British Columbia, December 23, 2026 \u2014 Leads & Copy \u2014 Majestic Gold Corp. (TSXV: MJS.V) (FSE: A0BK1D) and Lion One Metals Limited (TSXV: LIO.V) (OTCQX: LOMLF) have finalized a transaction wherein Majestic Gold Corp. has acquired a 25% equity interest in American Eagle R"
+    },
+    {
+      "title": "Lion One Metals Limited (TSXV: LIO) and Majestic Gold Corp. Finalize Joint Venture for Tuvatu Gold Project in Fiji",
+      "link": "https://canadianmarkets.news/lion-one-metals-limited-tsxv-lio-and-majestic-gold-corp-finalize-joint-venture-for-tuvatu-gold-project-in-fiji/?.tsrc=rss",
+      "source": "Yahoo Gold Futures",
+      "category": "gold",
+      "published": "2026-12-23T21:30:06+00:00",
+      "summary": "NORTH VANCOUVER, British Columbia \u2014 December 23, 2026 \u2014 Leads & Copy \u2014 Lion One Metals Limited (TSXV: LIO.V) (OTCQX: LOMLF) and Majestic Gold Corp. (TSXV: MJS.V) (FSE: A0BK1D) have finalized a transaction where Majestic Gold Corp. is acquiring a 25% equity ownership in American E"
+    },
+    {
+      "title": "\u2018This keeps me awake at night\u2019: Could rogue AI agents empty my bank account and life savings?",
+      "link": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "category": "stocks",
+      "published": "2026-12-23T21:30:00+00:00",
+      "summary": "The National Security Agency warned that AI\u2019s ability to improve itself could overwhelm current security defenses."
+    },
+    {
+      "title": "LMCI Completes Acquisition of the Cullaton Gold Project and Closes Private Placement of C$22.7 Million",
+      "link": "https://finance.yahoo.com/markets/commodities/articles/lmci-completes-acquisition-cullaton-gold-212500070.html?.tsrc=rss",
+      "source": "Yahoo Gold Futures",
+      "category": "gold",
+      "published": "2026-12-23T21:25:00+00:00",
+      "summary": "Acquisition and financing establish a well-capitalized Canadian gold exploration and development company focused on advancing a historically producing, high-grade gold project in NunavutVancouver, British Columbia--(Newsfile Corp. - December 23, 2026) - Laurentian Mountains Canad"
     }
   ]
 }
